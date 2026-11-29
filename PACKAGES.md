@@ -95,7 +95,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **cargo-release** — `/usr/bin/cargo-release`
 - [ ] **cargo-shuttle** — `/usr/bin/shuttle` (+1 more) · includes ECC G3
 - [ ] **cargo-tauri** — `/usr/bin/cargo-tauri` · includes ECC G3
-- [ ] **cef** — `/usr/lib/cef/libcef.so` · includes ECC G3 · includes AAA
+- [ ] **cef** — `/usr/lib/cef/libcef.so`
 - [ ] **chromium** — `/usr/bin/chromedriver` (+1 more)
 - [ ] **cilium-cli** — `/usr/bin/cilium-cli` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **clamui** — `/usr/bin/clamui` (+2 more)
@@ -235,7 +235,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **vivaldi** — `/opt/vivaldi/vivaldi-bin` · includes ECC G3 · includes AAA
 - [ ] **vl-convert** — `/usr/bin/vl-convert` · includes ECC G3 · includes AAA
 - [ ] **vortix** — `/usr/bin/vortix` · includes ECC G3
-- [ ] **wasm-bindgen** — `/usr/bin/wasm-bindgen-test-runner` · includes ECC G3
+- [ ] **wasm-bindgen** — `/usr/bin/wasm-bindgen-test-runner`
 - [ ] **wasm-pack** — `/usr/bin/wasm-pack` · includes ECC G3
 - [ ] **wasmtime** — `/usr/bin/wasmtime`
 - [ ] **wine-gecko** — `/usr/share/wine/gecko/wine-gecko-2.47.4-x86/nssckbi.dll` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA

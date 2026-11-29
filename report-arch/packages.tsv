@@ -21,10 +21,10 @@ cargo-pgrx-0.20.1-1-x86_64	cargo-pgrx	compiled-in:1	0	0	1	1	/usr/bin/cargo-pgrx
 cargo-release-1.1.7-1-x86_64	cargo-release	compiled-in:1	0	0	1	1	/usr/bin/cargo-release
 cargo-shuttle-0.57.3-2-x86_64	cargo-shuttle	compiled-in:2	1	0	1	2	/usr/bin/cargo-shuttle /usr/bin/shuttle
 cargo-tauri-2.11.5-1-x86_64	cargo-tauri	compiled-in:1	1	0	1	1	/usr/bin/cargo-tauri
-cef-156.0.30-2-x86_64	cef	compiled-in:1	1	1	1	1	/usr/lib/cef/libcef.so
+cef-158.0.6-1-x86_64	cef	compiled-in:1	0	0	1	1	/usr/lib/cef/libcef.so
 chromium-158.0.8127.88-2-x86_64	chromium	compiled-in:2	0	0	1	2	/usr/bin/chromedriver /usr/lib/chromium/chromium
 cilium-cli-0.19.6-1-x86_64	cilium-cli	compiled-in:1	1	1	0	1	/usr/bin/cilium-cli
-clamui-0.6.0-1-x86_64	clamui	compiled-in:3	0	0	1	3	/usr/bin/clamui /usr/bin/clamui-cli /usr/bin/clamui-scheduled-scan
+clamui-0.6.1-1-x86_64	clamui	compiled-in:3	0	0	1	3	/usr/bin/clamui /usr/bin/clamui-cli /usr/bin/clamui-scheduled-scan
 cloudflare-speed-cli-1.0.12-1-x86_64	cloudflare-speed-cli	compiled-in:1	1	0	1	1	/usr/bin/cloudflare-speed-cli
 code-1.138.0-2-x86_64	code	compiled-in:2,vendored-pem-file:1	1	1	1	3	/usr/lib/code/node_modules.asar /usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/lxc-exec /usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/wxc-exec.exe
 codebook-lsp-0.3.42-1-x86_64	codebook-lsp	compiled-in:1	1	0	1	1	/usr/bin/codebook-lsp
@@ -157,7 +157,7 @@ ruby-grpc-1.85.1-1-any	ruby-grpc	vendored-pem-file:1	0	0	1	1	/usr/lib/ruby/gems/
 ruby-httpclient-2.8.3-13-any	ruby-httpclient	vendored-pem-file:2	0	1	0	2	/usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert.pem /usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert1024.pem
 rustdesk-1.5.3-2-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
 rustypaste-cli-0.10.0-1-x86_64	rustypaste-cli	compiled-in:1	1	0	1	1	/usr/bin/rpaste
-sable-26.11.4-1-x86_64	sable	compiled-in:1	0	0	1	1	/usr/lib/sable/app.asar.unpacked/dist/sable_node.node
+sable-26.11.5-1-x86_64	sable	compiled-in:1	0	0	1	1	/usr/lib/sable/app.asar.unpacked/dist/sable_node.node
 samply-0.13.1-1-x86_64	samply	compiled-in:1	1	1	1	1	/usr/bin/samply
 sccache-0.19.0-2-x86_64	sccache	compiled-in:2	1	0	1	2	/usr/bin/sccache /usr/bin/sccache-dist
 schemacrawler-18.0.4-1-any	schemacrawler	vendored-in-archive:1	1	0	1	1	/opt/schemacrawler/lib/python-resources-25.5.5.0.3.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
@@ -201,11 +201,11 @@ vector-0.57.0-1-x86_64	vector	compiled-in:1	1	1	1	1	/usr/bin/vector
 vivaldi-8.3.4191.47-1-x86_64	vivaldi	compiled-in:1	1	1	1	1	/opt/vivaldi/vivaldi-bin
 vl-convert-1.9.0-2-x86_64	vl-convert	compiled-in:1	1	1	1	1	/usr/bin/vl-convert
 vortix-0.4.3-1-x86_64	vortix	compiled-in:1	1	0	1	1	/usr/bin/vortix
-wasm-bindgen-0.2.128-2-x86_64	wasm-bindgen	compiled-in:1	1	0	1	1	/usr/bin/wasm-bindgen-test-runner
+wasm-bindgen-0.2.130-1-x86_64	wasm-bindgen	compiled-in:1	0	0	1	1	/usr/bin/wasm-bindgen-test-runner
 wasm-pack-0.15.1-1-x86_64	wasm-pack	compiled-in:1	1	0	1	1	/usr/bin/wasm-pack
 wasmtime-51.0.0-1-x86_64	wasmtime	compiled-in:1	0	0	1	1	/usr/bin/wasmtime
 wine-gecko-2.47.4-2-x86_64	wine-gecko	compiled-in:2	0	1	0	2	/usr/share/wine/gecko/wine-gecko-2.47.4-x86/nssckbi.dll /usr/share/wine/gecko/wine-gecko-2.47.4-x86_64/nssckbi.dll
-wireman-0.3.9-1-x86_64	wireman	compiled-in:1	0	0	1	1	/usr/bin/wireman
+wireman-0.4.0-1-x86_64	wireman	compiled-in:1	0	0	1	1	/usr/bin/wireman
 wordpress-7.1.5-1-any	wordpress	vendored-pem-file:1	0	0	1	1	/usr/share/webapps/wordpress/wp-includes/certificates/ca-bundle.crt
 worker-build-0.9.0-1-x86_64	worker-build	compiled-in:1	0	0	1	1	/usr/bin/worker-build
 wp-cli-2.12.0-1-any	wp-cli	vendored-pem-file:1	1	1	1	1	/usr/bin/wp
