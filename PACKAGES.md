@@ -226,7 +226,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **tensorboard** — `/usr/lib/python3.14/site-packages/tensorboard_data_server/bin/server` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **thunderbird** — `/usr/lib/thunderbird/libxul.so` · includes AAA
 - [ ] **tinymist** — `/usr/bin/tinymist` · includes ECC G3
-- [ ] **treemd** — `/usr/bin/treemd` · includes ECC G3
+- [ ] **treemd** — `/usr/bin/treemd`
 - [ ] **tuicr** — `/usr/bin/tuicr`
 - [ ] **turbo** — `/usr/bin/turbo` · includes ECC G3
 - [ ] **uv** — `/usr/bin/uv`

@@ -9,7 +9,7 @@ aws-cli-1.46.1-1-any	aws-cli	vendored-pem-file:1	0	1	0	1	/usr/lib/python3.14/sit
 aws-cli-v2-2.37.9-1-any	aws-cli-v2	vendored-pem-file:1	0	1	0	1	/usr/lib/python3.14/site-packages/awscli/botocore/cacert.pem
 azure-cli-2.90.0-1-any	azure-cli	vendored-pem-file:2	1	1	1	2	/opt/azure-cli/lib/python3.14/site-packages/certifi/cacert.pem /opt/azure-cli/lib/python3.14/site-packages/pip/_vendor/certifi/cacert.pem
 bigloo-4.7a-2-x86_64	bigloo	compiled-in:4	0	1	0	4	/usr/lib/bigloo/4.7a/libbigloossl_s-4.7a.so /usr/lib/bigloo/4.7a/libbigloossl_s_mt-4.7a.so /usr/lib/bigloo/4.7a/libbigloossl_u-4.7a.so
-biome-2.6.8-1-x86_64	biome	compiled-in:1	0	0	1	1	/usr/bin/biome
+biome-2.6.9-1-x86_64	biome	compiled-in:1	0	0	1	1	/usr/bin/biome
 bun-1.4.5-1-x86_64	bun	compiled-in:1	0	0	1	1	/usr/bin/bun
 ca-certificates-mozilla-3.134-1-x86_64	ca-certificates-mozilla	vendored-pem-file:1	0	1	1	1	/usr/share/ca-certificates/trust-source/mozilla.trust.p11-kit
 caddy-2.11.7-1-x86_64	caddy	compiled-in:1	1	0	1	1	/usr/bin/caddy
@@ -99,7 +99,7 @@ mdfried-0.22.8-1-x86_64	mdfried	compiled-in:1	1	1	1	1	/usr/bin/mdfried
 meilisearch-1:1.58.0-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
 metasploit-6.5.13-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-2-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
-mise-2026.11.14-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
+mise-2026.11.15-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
 modrinth-app-0.23.5-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.5-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
@@ -122,7 +122,7 @@ nushell-0.117.0-2-x86_64	nushell	compiled-in:1	0	0	1	1	/usr/bin/nu
 oculante-0.9.6-1-x86_64	oculante	compiled-in:1	1	0	1	1	/usr/bin/oculante
 openai-codex-0.172.0-1-x86_64	openai-codex	compiled-in:3	0	0	1	3	/usr/lib/openai-codex/bin/codex /usr/lib/openai-codex/bin/codex-code-mode-host /usr/lib/openai-codex/bin/codex-responses-api-proxy
 opencode-2.4.2-1-x86_64	opencode	compiled-in:1	0	0	1	1	/usr/bin/opencode
-opendeck-2.14.2-2-x86_64	opendeck	compiled-in:1	1	0	1	1	/usr/bin/opendeck
+opendeck-2.14.3-1-x86_64	opendeck	compiled-in:1	1	0	1	1	/usr/bin/opendeck
 openfire-5.1.2-1-any	openfire	vendored-keystore:1	1	1	1	1	/etc/openfire/security/truststore
 openobserve-1.2.0-1-x86_64	openobserve	compiled-in:1	0	0	1	1	/usr/bin/openobserve
 opensearch-discovery-gce-plugin-3.10.1-1-x86_64	opensearch-discovery-gce-plugin	vendored-in-archive:2	0	1	0	2	/usr/share/opensearch/plugins/discovery-gce/google-api-client-1.35.2.jar!com/google/api/client/googleapis/google.jks /usr/share/opensearch/plugins/discovery-gce/google-api-client-1.35.2.jar!com/google/api/client/googleapis/google.p12
@@ -191,7 +191,7 @@ tensorboard-2.21.0-1-x86_64	tensorboard	compiled-in:1	1	1	0	1	/usr/lib/python3.1
 testssl.sh-3.2.5-1-any	testssl.sh	vendored-pem-file:5	1	1	1	5	/usr/share/testssl.sh/etc/Apple.pem /usr/share/testssl.sh/etc/Java.pem /usr/share/testssl.sh/etc/Linux.pem
 thunderbird-160.0-1-x86_64	thunderbird	compiled-in:1	0	1	1	1	/usr/lib/thunderbird/libxul.so
 tinymist-1:0.15.12-1-x86_64	tinymist	compiled-in:1	1	0	1	1	/usr/bin/tinymist
-treemd-0.10.0-1-x86_64	treemd	compiled-in:1	1	0	1	1	/usr/bin/treemd
+treemd-0.12.0-1-x86_64	treemd	compiled-in:1	0	0	1	1	/usr/bin/treemd
 tuicr-0.30.0-1-x86_64	tuicr	compiled-in:1	0	0	1	1	/usr/bin/tuicr
 turbo-2.9.16-2-x86_64	turbo	compiled-in:1	1	0	1	1	/usr/bin/turbo
 unrealircd-6.2.8-1-x86_64	unrealircd	vendored-pem-file:1	0	0	1	1	/etc/unrealircd/tls/curl-ca-bundle.crt
