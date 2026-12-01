@@ -13,7 +13,7 @@ Fix: Replace the file with a symlink to `${cacert}/etc/ssl/certs/ca-bundle.crt`,
 - [ ] **dotnet-sdk-8.0** — `/usr/share/dotnet/sdk/8.0.133/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **ejabberd** — `/usr/lib/pkix-1.0.10/priv/cacert.pem` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **gitlab** — `/usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/gems/grpc-1.81.1/etc/roots.pem` (+4 more) · includes ECC G3 · includes AAA
-- [ ] **gnustep-base** — `/usr/lib/GNUstep/Libraries/gnustep-base/Versions/1.31/Resources/GSTLS/ca-certificates.crt` · stale bundle, no SSL.com 2022 · includes AAA
+- [ ] **gnustep-base** — `/usr/lib/GNUstep/Libraries/gnustep-base/Versions/1.32/Resources/GSTLS/ca-certificates.crt` · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **google-cloud-cli** — `/opt/google-cloud-cli/lib/third_party/certifi/cacert.pem` (+6 more)
 - [ ] **gpac** — `/usr/share/gpac/res/ca-bundle.crt` · includes ECC G3 · includes AAA
 - [ ] **grpc** — `/usr/share/grpc/roots.pem`
