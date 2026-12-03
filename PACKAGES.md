@@ -38,7 +38,7 @@ Fix: Replace the file with a symlink to `${cacert}/etc/ssl/certs/ca-bundle.crt`,
 - [ ] **testssl.sh** — `/usr/share/testssl.sh/etc/Java.pem` (+4 more) · includes ECC G3 · includes AAA
 - [ ] **unrealircd** — `/etc/unrealircd/tls/curl-ca-bundle.crt`
 - [ ] **wordpress** — `/usr/share/webapps/wordpress/wp-includes/certificates/ca-bundle.crt`
-- [ ] **wp-cli** — `/usr/bin/wp` · includes ECC G3 · includes AAA
+- [ ] **wp-cli** — `/usr/bin/wp`
 
 ### Bundle inside a wheel, jar or zip (20)
 
@@ -148,7 +148,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **librewolf** — `/usr/lib/librewolf/libxul.so` · includes AAA
 - [ ] **links** — `/usr/bin/links` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **llmfit** — `/usr/bin/llmfit`
-- [ ] **marmite** — `/usr/bin/marmite` · includes ECC G3
+- [ ] **marmite** — `/usr/bin/marmite`
 - [ ] **matrix-authentication-service** — `/usr/bin/mas-cli`
 - [ ] **matugen** — `/usr/bin/matugen` · includes ECC G3 · includes AAA
 - [ ] **maturin** — `/usr/bin/maturin` · includes ECC G3
@@ -247,6 +247,6 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **zeroclaw** — `/usr/bin/zeroclaw`
 - [ ] **zeroclaw-acp-bridge** — `/usr/bin/zeroclaw-acp-bridge`
 - [ ] **zerocode** — `/usr/bin/zerocode`
-- [ ] **zigbee2mqtt** — `/usr/share/webapps/zigbee2mqtt/node_modules/.pnpm/@biomejs+cli-linux-x64@2.5.11/node_modules/@biomejs/cli-linux-x64/biome` · includes ECC G3
+- [ ] **zigbee2mqtt** — `/usr/share/webapps/zigbee2mqtt/node_modules/.pnpm/@biomejs+cli-linux-x64@2.6.9/node_modules/@biomejs/cli-linux-x64/biome`
 - [ ] **zotero** — `/usr/lib/zotero/libxul.so` · includes ECC G3 · includes AAA
 
