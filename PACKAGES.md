@@ -46,7 +46,7 @@ Fix: Patch the bundle inside the archive at build time, or patch the code to use
 
 - [ ] **ghidra** — `/opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/data/jython-2.7.4/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **gitlab** — `/usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/cache/excon-1.8.0.gem!data.tar.gz!gunzip` (+8 more) · includes ECC G3 · includes AAA
-- [ ] **gitlab-runner** — `/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.1.tar.xz!unxz` (+3 more)
+- [ ] **gitlab-runner** — `/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.2.tar.xz!unxz` (+3 more)
 - [ ] **gradle** — `/usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **intellij-idea-oss** — `/usr/share/idea/plugins/gradle-plugin/lib/intellij.libraries.gradle.jar!org/gradle/internal/impldep/com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **jadx** — `/usr/share/java/jadx/lib/jadx-1.5.6-all.jar!libj2v8_linux_x86_64.so` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
@@ -185,7 +185,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **proxyboi** — `/usr/bin/proxyboi` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **pycharm-community-edition** — `/usr/share/pycharm/plugins/jcef-plugin/jcef/libcef.so` · includes ECC G3 · includes AAA
 - [ ] **pyflow** — `/usr/bin/pyflow` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
-- [ ] **python-primp** — `/usr/lib/python3.14/site-packages/primp/primp.abi3.so` · includes ECC G3
+- [ ] **python-primp** — `/usr/lib/python3.14/site-packages/primp/primp.abi3.so`
 - [ ] **python-proton-vpn-api-core** — `/usr/lib/nm-protun-service` (+1 more)
 - [ ] **python-vl-convert** — `/usr/lib/python3.14/site-packages/vl_convert/vl_convert.abi3.so` · includes ECC G3 · includes AAA
 - [ ] **qt6-webengine** — `/usr/lib/qt6/webenginedriver` (+1 more) · includes AAA
