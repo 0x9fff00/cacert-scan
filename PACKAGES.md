@@ -201,7 +201,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **sccache** — `/usr/bin/sccache` (+1 more) · includes ECC G3
 - [ ] **selene** — `/usr/bin/selene` · includes ECC G3 · includes AAA
 - [ ] **sendme** — `/usr/bin/sendme`
-- [ ] **servo** — `/opt/servo/servoshell`
+- [ ] **servo** — `/usr/lib/servo/servoshell`
 - [ ] **shadowsocks-rust** — `/usr/bin/sslocal` (+3 more) · includes ECC G3
 - [ ] **signal-desktop** — `/usr/lib/signal-desktop/signal-desktop` · includes ECC G3 · includes AAA
 - [ ] **signstar-host** — `/usr/bin/signstar-sign` (+2 more)

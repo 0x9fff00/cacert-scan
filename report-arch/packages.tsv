@@ -11,7 +11,7 @@ azure-cli-2.90.0-1-any	azure-cli	vendored-pem-file:2	1	1	1	2	/opt/azure-cli/lib/
 bigloo-4.7a-2-x86_64	bigloo	compiled-in:4	0	1	0	4	/usr/lib/bigloo/4.7a/libbigloossl_s-4.7a.so /usr/lib/bigloo/4.7a/libbigloossl_s_mt-4.7a.so /usr/lib/bigloo/4.7a/libbigloossl_u-4.7a.so
 biome-2.6.10-1-x86_64	biome	compiled-in:1	0	0	1	1	/usr/bin/biome
 bun-1.4.5-1-x86_64	bun	compiled-in:1	0	0	1	1	/usr/bin/bun
-ca-certificates-mozilla-3.134-1-x86_64	ca-certificates-mozilla	vendored-pem-file:1	0	1	1	1	/usr/share/ca-certificates/trust-source/mozilla.trust.p11-kit
+ca-certificates-mozilla-3.135-1-x86_64	ca-certificates-mozilla	vendored-pem-file:1	0	1	1	1	/usr/share/ca-certificates/trust-source/mozilla.trust.p11-kit
 caddy-2.11.7-1-x86_64	caddy	compiled-in:1	1	0	1	1	/usr/bin/caddy
 cargo-about-0.8.4-2-x86_64	cargo-about	compiled-in:1	1	0	1	1	/usr/bin/cargo-about
 cargo-edit-0.13.14-1-x86_64	cargo-edit	compiled-in:1	0	0	1	1	/usr/bin/cargo-upgrade
@@ -111,7 +111,7 @@ nextcloud-35.0.3-1-any	nextcloud	vendored-pem-file:1	0	0	1	1	/usr/share/webapps/
 nextcloud-app-notify_push-1.4.2-1-x86_64	nextcloud-app-notify_push	compiled-in:1	0	0	1	1	/usr/share/webapps/nextcloud/apps/notify_push/bin/x86_64/notify_push
 nim-2.4.2-1-x86_64	nim	compiled-in:1	0	0	1	1	/usr/bin/nimble
 nmap-7.993-2-x86_64	nmap	vendored-pem-file:1	1	0	1	1	/usr/share/ncat/ca-bundle.crt
-nodejs-26.13.1-2-x86_64	nodejs	compiled-in:1	0	0	1	1	/usr/bin/node
+nodejs-26.14.0-1-x86_64	nodejs	compiled-in:1	0	0	1	1	/usr/bin/node
 nodejs-lts-jod-22.23.5-1-x86_64	nodejs-lts-jod	compiled-in:1	0	0	1	1	/usr/bin/node
 nodejs-lts-krypton-24.22.3-2-x86_64	nodejs-lts-krypton	compiled-in:1	0	0	1	1	/usr/bin/node
 nsight-compute-2026.4.0.10-1-x86_64	nsight-compute	vendored-pem-file:2,compiled-in:1,vendored-in-archive:1	1	1	1	4	/usr/lib/nsight-compute/extras/python/cacert.pem /usr/lib/nsight-compute/host/linux-desktop-glibc_2_11_3-x64/libQt6WebEngineCore.so.6 /usr/lib/nsight-compute/host/target-linux-x64/python/lib/python3.12/ensurepip/_bundled/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
@@ -130,7 +130,7 @@ opensearch-ml-commons-plugin-3.10.1.0-1-x86_64	opensearch-ml-commons-plugin	vend
 opensearch-repository-gcs-plugin-3.10.1-1-x86_64	opensearch-repository-gcs-plugin	vendored-in-archive:2	0	1	0	2	/usr/share/opensearch/plugins/repository-gcs/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/opensearch/plugins/repository-gcs/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
 osquery-5.23.1-2-x86_64	osquery	vendored-pem-file:1	1	1	0	1	/usr/share/osquery/certs/certs.pem
 pixi-0.86.0-1-x86_64	pixi	compiled-in:1	0	0	1	1	/usr/bin/pixi
-pnpm-12.25.1-1-x86_64	pnpm	compiled-in:1	0	0	1	1	/usr/bin/pnpm
+pnpm-12.26.0-1-x86_64	pnpm	compiled-in:1	0	0	1	1	/usr/bin/pnpm
 prek-0.6.0-1-x86_64	prek	compiled-in:1	0	0	1	1	/usr/bin/prek
 probe-rs-0.32.0-1-x86_64	probe-rs	compiled-in:1	1	0	1	1	/usr/bin/probe-rs
 proxyboi-0.5.0-3-x86_64	proxyboi	compiled-in:1	1	1	0	1	/usr/bin/proxyboi
@@ -155,7 +155,7 @@ rebels-in-the-sky-1.8.1-1-x86_64	rebels-in-the-sky	compiled-in:1	1	0	1	1	/usr/bi
 retroarch-1.22.2-6-x86_64	retroarch	compiled-in:1	0	1	0	1	/usr/bin/retroarch
 ruby-grpc-1.85.1-1-any	ruby-grpc	vendored-pem-file:1	0	0	1	1	/usr/lib/ruby/gems/3.4.0/gems/grpc-1.85.1/etc/roots.pem
 ruby-httpclient-2.8.3-13-any	ruby-httpclient	vendored-pem-file:2	0	1	0	2	/usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert.pem /usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert1024.pem
-rustdesk-1.5.3-3-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
+rustdesk-1.5.4-1-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
 rustypaste-cli-0.10.0-1-x86_64	rustypaste-cli	compiled-in:1	1	0	1	1	/usr/bin/rpaste
 sable-26.12.2-1-x86_64	sable	compiled-in:1	0	0	1	1	/usr/lib/sable/app.asar.unpacked/dist/sable_node.node
 samply-0.13.1-1-x86_64	samply	compiled-in:1	1	1	1	1	/usr/bin/samply
@@ -163,11 +163,11 @@ sccache-0.19.0-2-x86_64	sccache	compiled-in:2	1	0	1	2	/usr/bin/sccache /usr/bin/
 schemacrawler-18.0.4-1-any	schemacrawler	vendored-in-archive:1	1	0	1	1	/opt/schemacrawler/lib/python-resources-25.5.5.0.3.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 selene-0.33.0-1-x86_64	selene	compiled-in:1	1	1	1	1	/usr/bin/selene
 sendme-0.37.2-1-x86_64	sendme	compiled-in:1	0	0	1	1	/usr/bin/sendme
-servo-0.8.0-1-x86_64	servo	compiled-in:1	0	0	1	1	/opt/servo/servoshell
+servo-0.8.0-2-x86_64	servo	compiled-in:1	0	0	1	1	/usr/lib/servo/servoshell
 shadowsocks-rust-1.25.0-1-x86_64	shadowsocks-rust	compiled-in:4	1	0	1	4	/usr/bin/sslocal /usr/bin/ssmanager /usr/bin/ssserver
 signal-desktop-8.37.0-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/signal-desktop/signal-desktop
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
-sing-box-1.14.7-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
+sing-box-1.14.8-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-1-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
 smolvm-1.38.3-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
