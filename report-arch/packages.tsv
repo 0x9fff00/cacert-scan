@@ -30,13 +30,13 @@ code-1.138.0-2-x86_64	code	compiled-in:2,vendored-pem-file:1	1	1	1	3	/usr/lib/co
 codebook-lsp-0.3.42-1-x86_64	codebook-lsp	compiled-in:1	1	0	1	1	/usr/bin/codebook-lsp
 composer-2.11.3-1-any	composer	vendored-pem-file:1	0	0	1	1	/usr/bin/composer
 deltachat-rpc-server-2.69.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	/usr/bin/deltachat-rpc-server
-deno-2.9.8-1-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
+deno-2.9.9-1-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
 dioxus-cli-0.7.11-1-x86_64	dioxus-cli	compiled-in:1	1	0	1	1	/usr/bin/dx
-discord-1:1.0.172-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
+discord-1:1.0.173-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
 dotnet-sdk-10.0-10.0.14.sdk114-2-x86_64	dotnet-sdk-10.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.114/trustedroots/timestampctl.pem
 dotnet-sdk-10.0.14.sdk114-2-x86_64	dotnet-sdk	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.114/trustedroots/timestampctl.pem
 dotnet-sdk-8.0-8.0.33.sdk133-2-x86_64	dotnet-sdk-8.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/8.0.133/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/8.0.133/trustedroots/timestampctl.pem
-dprint-0.66.1-1-x86_64	dprint	compiled-in:1	0	0	1	1	/usr/bin/dprint
+dprint-0.66.2-1-x86_64	dprint	compiled-in:1	0	0	1	1	/usr/bin/dprint
 dra-0.10.3-1-x86_64	dra	compiled-in:1	1	0	1	1	/usr/bin/dra
 dsq-0.23.0-3-x86_64	dsq	compiled-in:1	1	1	0	1	/usr/bin/dsq
 ducker-0.6.5-2-x86_64	ducker	compiled-in:1	1	0	1	1	/usr/bin/ducker
@@ -53,7 +53,7 @@ esp-generate-2.0.0-1-x86_64	esp-generate	compiled-in:1	1	0	1	1	/usr/bin/esp-gene
 espflash-4.7.0-1-x86_64	espflash	compiled-in:2	0	0	1	2	/usr/bin/cargo-espflash /usr/bin/espflash
 espup-0.19.0-1-x86_64	espup	compiled-in:1	0	0	1	1	/usr/bin/espup
 firefox-161.0.1-1-x86_64	firefox	compiled-in:1	0	1	1	1	/usr/lib/firefox/libxul.so
-firefox-developer-edition-162.0b5-1-x86_64	firefox-developer-edition	compiled-in:1	0	1	1	1	/usr/lib/firefox-developer-edition/libxul.so
+firefox-developer-edition-163.0b1-1-x86_64	firefox-developer-edition	compiled-in:1	0	1	1	1	/usr/lib/firefox-developer-edition/libxul.so
 flawz-0.4.1-2-x86_64	flawz	compiled-in:1	1	0	1	1	/usr/bin/flawz
 fnm-1.39.0-1-x86_64	fnm	compiled-in:1	1	1	1	1	/usr/bin/fnm
 ghidra-12.2-1-x86_64	ghidra	vendored-in-archive:2	1	1	0	2	/opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/data/jython-2.7.4/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem /opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/lib/jython-standalone-2.7.4.jar!Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem
@@ -67,11 +67,11 @@ gradle-9.9.3-1-any	gradle	vendored-in-archive:2	0	1	0	2	/usr/share/java/gradle/l
 grafana-agent-0.44.8-1-x86_64	grafana-agent	compiled-in:1	1	1	1	1	/usr/bin/grafana-agent
 grafana-agentctl-0.44.8-1-x86_64	grafana-agentctl	compiled-in:1	1	1	1	1	/usr/bin/grafana-agentctl
 grafana-alloy-1.22.0-1-x86_64	grafana-alloy	compiled-in:1	1	1	1	1	/usr/bin/grafana-alloy
-grpc-1.84.3-1-x86_64	grpc	vendored-pem-file:1	0	0	1	1	/usr/share/grpc/roots.pem
+grpc-1.85.4-1-x86_64	grpc	vendored-pem-file:1	0	0	1	1	/usr/share/grpc/roots.pem
 gsoap-2.8.147-1-x86_64	gsoap	vendored-pem-file:1	1	1	1	1	/usr/share/gsoap/plugin/cacerts.c
-gst-plugin-burn-0.15.4-2-x86_64	gst-plugin-burn	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstburn.so
-gst-plugin-deepgram-0.15.4-2-x86_64	gst-plugin-deepgram	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstdeepgram.so
-gst-plugin-rswebrtc-0.15.4-2-x86_64	gst-plugin-rswebrtc	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstrswebrtc.so
+gst-plugin-burn-0.15.4-3-x86_64	gst-plugin-burn	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstburn.so
+gst-plugin-deepgram-0.15.4-3-x86_64	gst-plugin-deepgram	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstdeepgram.so
+gst-plugin-rswebrtc-0.15.4-3-x86_64	gst-plugin-rswebrtc	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstrswebrtc.so
 halp-0.2.0-2-x86_64	halp	compiled-in:1	1	1	1	1	/usr/bin/halp
 hazelnut-0.3.0-1-x86_64	hazelnut	compiled-in:1	1	0	1	1	/usr/bin/hazelnut
 health-0.95.0-7-x86_64	health	compiled-in:1	1	1	0	1	/usr/bin/dev.Cogitri.Health
@@ -96,10 +96,10 @@ matugen-4.2.0-1-x86_64	matugen	compiled-in:1	1	1	1	1	/usr/bin/matugen
 maturin-1.15.0-1-x86_64	maturin	compiled-in:1	1	0	1	1	/usr/bin/maturin
 md-tui-0.11.2-1-x86_64	md-tui	compiled-in:1	0	0	1	1	/usr/bin/md-tui
 mdfried-0.22.8-1-x86_64	mdfried	compiled-in:1	1	1	1	1	/usr/bin/mdfried
-meilisearch-1:1.59.0-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
+meilisearch-1:1.60.0-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
 metasploit-6.5.13-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-2-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
-mise-2026.12.4-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
+mise-2026.12.5-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
 modrinth-app-0.24.0-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.5-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
@@ -121,7 +121,7 @@ numbat-1.24.0-1-x86_64	numbat	compiled-in:1	1	0	1	1	/usr/bin/numbat
 nushell-0.117.0-2-x86_64	nushell	compiled-in:1	0	0	1	1	/usr/bin/nu
 oculante-0.9.6-1-x86_64	oculante	compiled-in:1	1	0	1	1	/usr/bin/oculante
 openai-codex-0.174.0-1-x86_64	openai-codex	compiled-in:3	0	0	1	3	/usr/lib/openai-codex/bin/codex /usr/lib/openai-codex/bin/codex-code-mode-host /usr/lib/openai-codex/bin/codex-responses-api-proxy
-opencode-2.4.5-1-x86_64	opencode	compiled-in:1	0	0	1	1	/usr/bin/opencode
+opencode-2.4.6-1-x86_64	opencode	compiled-in:1	0	0	1	1	/usr/bin/opencode
 opendeck-2.14.3-1-x86_64	opendeck	compiled-in:1	1	0	1	1	/usr/bin/opendeck
 openfire-5.1.2-1-any	openfire	vendored-keystore:1	1	1	1	1	/etc/openfire/security/truststore
 openobserve-1.2.0-1-x86_64	openobserve	compiled-in:1	0	0	1	1	/usr/bin/openobserve
@@ -130,17 +130,17 @@ opensearch-ml-commons-plugin-3.10.1.0-1-x86_64	opensearch-ml-commons-plugin	vend
 opensearch-repository-gcs-plugin-3.10.1-1-x86_64	opensearch-repository-gcs-plugin	vendored-in-archive:2	0	1	0	2	/usr/share/opensearch/plugins/repository-gcs/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/opensearch/plugins/repository-gcs/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
 osquery-5.23.1-2-x86_64	osquery	vendored-pem-file:1	1	1	0	1	/usr/share/osquery/certs/certs.pem
 pixi-0.86.0-1-x86_64	pixi	compiled-in:1	0	0	1	1	/usr/bin/pixi
-pnpm-12.26.0-1-x86_64	pnpm	compiled-in:1	0	0	1	1	/usr/bin/pnpm
+pnpm-12.27.0-1-x86_64	pnpm	compiled-in:1	0	0	1	1	/usr/bin/pnpm
 prek-0.6.1-1-x86_64	prek	compiled-in:1	0	0	1	1	/usr/bin/prek
 probe-rs-0.32.0-1-x86_64	probe-rs	compiled-in:1	1	0	1	1	/usr/bin/probe-rs
-proxyboi-0.5.0-3-x86_64	proxyboi	compiled-in:1	1	1	0	1	/usr/bin/proxyboi
+proxyboi-0.5.0-4-x86_64	proxyboi	compiled-in:1	1	1	0	1	/usr/bin/proxyboi
 pycharm-community-edition-2026.3.0.2-1-x86_64	pycharm-community-edition	vendored-in-archive:3,vendored-keystore:1,compiled-in:1	1	1	1	5	/usr/share/pycharm/jbr/lib/security/cacerts /usr/share/pycharm/plugins/jcef-plugin/jcef/libcef.so /usr/share/pycharm/plugins/python-ce/helpers/pip-25.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 pyflow-0.3.1-3-x86_64	pyflow	compiled-in:1	1	1	0	1	/usr/bin/pyflow
 pypy-8.1.1-1-x86_64	pypy	vendored-in-archive:1	1	1	0	1	/opt/pypy/lib-python/2.7/ensurepip/_bundled/pip-20.0.2-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 pypy3-8.1.1-1-x86_64	pypy3	vendored-in-archive:1	1	1	1	1	/opt/pypy3/lib/pypy3.12/ensurepip/_bundled/pip-25.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 python-3.14.10-1-x86_64	python	vendored-in-archive:1	0	0	1	1	/usr/lib/python3.14/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 python-botocore-1.43.108-1-any	python-botocore	vendored-pem-file:1	0	1	0	1	/usr/lib/python3.14/site-packages/botocore/cacert.pem
-python-grpcio-1.84.3-1-x86_64	python-grpcio	vendored-pem-file:1	0	0	1	1	/usr/lib/python3.14/site-packages/grpc/_cython/_credentials/roots.pem
+python-grpcio-1.85.4-1-x86_64	python-grpcio	vendored-pem-file:1	0	0	1	1	/usr/lib/python3.14/site-packages/grpc/_cython/_credentials/roots.pem
 python-pip-26.3-1-any	python-pip	vendored-pem-file:1	0	0	1	1	/usr/lib/python3.14/site-packages/pip/_vendor/certifi/cacert.pem
 python-primp-2.0.2-1-x86_64	python-primp	compiled-in:1	0	0	1	1	/usr/lib/python3.14/site-packages/primp/primp.abi3.so
 python-proton-vpn-api-core-6.2.0-1-x86_64	python-proton-vpn-api-core	compiled-in:2	0	0	1	2	/usr/lib/nm-protun-service /usr/lib/python3.14/site-packages/proton/vpn/platform.abi3.so
@@ -160,7 +160,7 @@ rustypaste-cli-0.10.0-1-x86_64	rustypaste-cli	compiled-in:1	1	0	1	1	/usr/bin/rpa
 sable-26.12.3-1-x86_64	sable	compiled-in:1	0	0	1	1	/usr/lib/sable/app.asar.unpacked/dist/sable_node.node
 samply-0.13.1-1-x86_64	samply	compiled-in:1	1	1	1	1	/usr/bin/samply
 sccache-0.19.0-2-x86_64	sccache	compiled-in:2	1	0	1	2	/usr/bin/sccache /usr/bin/sccache-dist
-schemacrawler-18.0.4-1-any	schemacrawler	vendored-in-archive:1	1	0	1	1	/opt/schemacrawler/lib/python-resources-25.5.5.0.3.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
+schemacrawler-18.0.5-1-any	schemacrawler	vendored-in-archive:1	1	0	1	1	/opt/schemacrawler/lib/python-resources-25.6.5.1.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 selene-0.33.0-1-x86_64	selene	compiled-in:1	1	1	1	1	/usr/bin/selene
 sendme-0.37.2-1-x86_64	sendme	compiled-in:1	0	0	1	1	/usr/bin/sendme
 servo-0.8.0-2-x86_64	servo	compiled-in:1	0	0	1	1	/usr/lib/servo/servoshell
@@ -169,12 +169,12 @@ signal-desktop-8.37.0-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/sig
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
 sing-box-1.14.8-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-1-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
-smolvm-1.39.0-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
+smolvm-1.40.5-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
 snapper-fmt-0.11.11-1-x86_64	snapper-fmt	compiled-in:1	1	1	1	1	/usr/bin/snapper-fmt
 solr-10.1.0-1-any	solr	vendored-in-archive:2	0	1	0	2	/usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
 sshx-0.4.1-2-x86_64	sshx	compiled-in:2	1	1	1	2	/usr/bin/sshx /usr/bin/sshx-server
-stalwart-1.2.3-1-x86_64	stalwart	compiled-in:1	0	1	1	1	/usr/bin/stalwart
+stalwart-1.2.4-1-x86_64	stalwart	compiled-in:1	0	1	1	1	/usr/bin/stalwart
 stalwart-proxy-2.0.0-1-x86_64	stalwart-proxy	compiled-in:1	0	0	1	1	/usr/bin/stalwart-proxy
 supertuxkart-1.5-2-x86_64	supertuxkart	vendored-pem-file:1	1	1	0	1	/usr/share/supertuxkart/data/cacert.pem
 symposium-0.7.0-1-x86_64	symposium	compiled-in:1	1	0	1	1	/usr/bin/cargo-agents
@@ -205,7 +205,7 @@ wasm-bindgen-0.2.130-1-x86_64	wasm-bindgen	compiled-in:1	0	0	1	1	/usr/bin/wasm-b
 wasm-pack-0.15.1-1-x86_64	wasm-pack	compiled-in:1	1	0	1	1	/usr/bin/wasm-pack
 wasmtime-51.0.1-1-x86_64	wasmtime	compiled-in:1	0	0	1	1	/usr/bin/wasmtime
 wine-gecko-2.47.4-2-x86_64	wine-gecko	compiled-in:2	0	1	0	2	/usr/share/wine/gecko/wine-gecko-2.47.4-x86/nssckbi.dll /usr/share/wine/gecko/wine-gecko-2.47.4-x86_64/nssckbi.dll
-wireman-0.4.0-1-x86_64	wireman	compiled-in:1	0	0	1	1	/usr/bin/wireman
+wireman-0.6.0-1-x86_64	wireman	compiled-in:1	0	0	1	1	/usr/bin/wireman
 wordpress-7.1.5-1-any	wordpress	vendored-pem-file:1	0	0	1	1	/usr/share/webapps/wordpress/wp-includes/certificates/ca-bundle.crt
 worker-build-0.9.0-1-x86_64	worker-build	compiled-in:1	0	0	1	1	/usr/bin/worker-build
 wp-cli-3.0.1-1-any	wp-cli	vendored-pem-file:1	0	0	1	1	/usr/bin/wp

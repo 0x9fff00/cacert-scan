@@ -61,7 +61,7 @@ Fix: Patch the bundle inside the archive at build time, or patch the code to use
 - [ ] **pypy3** — `/opt/pypy3/lib/pypy3.12/ensurepip/_bundled/pip-25.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem` · includes ECC G3 · includes AAA
 - [ ] **python** — `/usr/lib/python3.14/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem`
 - [ ] **python-virtualenv** — `/usr/lib/python3.14/site-packages/virtualenv/seed/wheels/embed/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem` (+1 more) · includes ECC G3
-- [ ] **schemacrawler** — `/opt/schemacrawler/lib/python-resources-25.5.5.0.3.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem` · includes ECC G3
+- [ ] **schemacrawler** — `/opt/schemacrawler/lib/python-resources-25.6.5.1.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem` · includes ECC G3
 - [ ] **solr** — `/usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **zaproxy** — `/usr/share/zaproxy/plugin/webdriverlinux-release-169.zap!webdriver/linux/64/chromedriver` (+3 more) · includes ECC G3
 
