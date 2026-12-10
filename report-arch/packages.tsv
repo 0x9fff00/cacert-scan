@@ -1,7 +1,7 @@
 package	base	classes	ecc_g3	aaa_anchor	sslcom_2022	n_files	example_files
 acme-redirect-0.8.2-1-x86_64	acme-redirect	compiled-in:1	0	0	1	1	/usr/bin/acme-redirect
 aichat-0.30.0-4-x86_64	aichat	compiled-in:1	1	0	1	1	/usr/bin/aichat
-anki-26.09.5-1-x86_64	anki	compiled-in:1	0	0	1	1	/usr/lib/python3.14/site-packages/anki/_rsbridge.so
+anki-26.11-1-x86_64	anki	compiled-in:1	0	0	1	1	/usr/lib/python3.14/site-packages/anki/_rsbridge.so
 apt-swarm-0.6.1-1-x86_64	apt-swarm	compiled-in:1	0	0	1	1	/usr/bin/apt-swarm
 archlinux-userland-fs-cmp-0.1.0-3-x86_64	archlinux-userland-fs-cmp	compiled-in:1	1	1	1	1	/usr/bin/archlinux-userland-fs-cmp
 artem-3.0.0-4-x86_64	artem	compiled-in:1	1	1	1	1	/usr/bin/artem
@@ -21,14 +21,14 @@ cargo-pgrx-0.20.1-1-x86_64	cargo-pgrx	compiled-in:1	0	0	1	1	/usr/bin/cargo-pgrx
 cargo-release-1.1.7-1-x86_64	cargo-release	compiled-in:1	0	0	1	1	/usr/bin/cargo-release
 cargo-shuttle-0.57.3-2-x86_64	cargo-shuttle	compiled-in:2	1	0	1	2	/usr/bin/cargo-shuttle /usr/bin/shuttle
 cargo-tauri-2.11.5-1-x86_64	cargo-tauri	compiled-in:1	1	0	1	1	/usr/bin/cargo-tauri
-cef-158.0.7-1-x86_64	cef	compiled-in:1	0	0	1	1	/usr/lib/cef/libcef.so
+cef-158.0.7-2-x86_64	cef	compiled-in:1	0	0	1	1	/usr/lib/cef/libcef.so
 chromium-159.0.8154.58-1-x86_64	chromium	compiled-in:2	0	0	1	2	/usr/bin/chromedriver /usr/lib/chromium/chromium
 cilium-cli-0.20.3-1-x86_64	cilium-cli	compiled-in:1	1	1	0	1	/usr/bin/cilium-cli
 clamui-0.6.1-1-x86_64	clamui	compiled-in:3	0	0	1	3	/usr/bin/clamui /usr/bin/clamui-cli /usr/bin/clamui-scheduled-scan
 cloudflare-speed-cli-1.0.12-1-x86_64	cloudflare-speed-cli	compiled-in:1	1	0	1	1	/usr/bin/cloudflare-speed-cli
 code-1.138.0-2-x86_64	code	compiled-in:2,vendored-pem-file:1	1	1	1	3	/usr/lib/code/node_modules.asar /usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/lxc-exec /usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/wxc-exec.exe
 codebook-lsp-0.3.42-1-x86_64	codebook-lsp	compiled-in:1	1	0	1	1	/usr/bin/codebook-lsp
-composer-2.11.3-1-any	composer	vendored-pem-file:1	0	0	1	1	/usr/bin/composer
+composer-2.11.4-1-any	composer	vendored-pem-file:1	0	0	1	1	/usr/bin/composer
 deltachat-rpc-server-2.69.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	/usr/bin/deltachat-rpc-server
 deno-2.9.9-2-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
 dioxus-cli-0.7.11-1-x86_64	dioxus-cli	compiled-in:1	1	0	1	1	/usr/bin/dx
@@ -36,7 +36,7 @@ discord-1:1.0.173-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/upda
 dotnet-sdk-10.0-10.0.14.sdk114-2-x86_64	dotnet-sdk-10.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.114/trustedroots/timestampctl.pem
 dotnet-sdk-10.0.14.sdk114-2-x86_64	dotnet-sdk	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.114/trustedroots/timestampctl.pem
 dotnet-sdk-8.0-8.0.33.sdk133-2-x86_64	dotnet-sdk-8.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/8.0.133/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/8.0.133/trustedroots/timestampctl.pem
-dprint-0.66.2-1-x86_64	dprint	compiled-in:1	0	0	1	1	/usr/bin/dprint
+dprint-0.66.3-1-x86_64	dprint	compiled-in:1	0	0	1	1	/usr/bin/dprint
 dra-0.10.3-1-x86_64	dra	compiled-in:1	1	0	1	1	/usr/bin/dra
 dsq-0.23.0-3-x86_64	dsq	compiled-in:1	1	1	0	1	/usr/bin/dsq
 ducker-0.6.5-2-x86_64	ducker	compiled-in:1	1	0	1	1	/usr/bin/ducker
@@ -52,8 +52,8 @@ emby-theater-3.0.21-3-x86_64	emby-theater	compiled-in:1	1	1	0	1	/usr/lib/emby-th
 esp-generate-2.0.0-1-x86_64	esp-generate	compiled-in:1	1	0	1	1	/usr/bin/esp-generate
 espflash-4.7.0-1-x86_64	espflash	compiled-in:2	0	0	1	2	/usr/bin/cargo-espflash /usr/bin/espflash
 espup-0.19.0-1-x86_64	espup	compiled-in:1	0	0	1	1	/usr/bin/espup
-firefox-161.0.1-1-x86_64	firefox	compiled-in:1	0	1	1	1	/usr/lib/firefox/libxul.so
-firefox-developer-edition-163.0b1-1-x86_64	firefox-developer-edition	compiled-in:1	0	1	1	1	/usr/lib/firefox-developer-edition/libxul.so
+firefox-162.0-1-x86_64	firefox	compiled-in:1	0	1	1	1	/usr/lib/firefox/libxul.so
+firefox-developer-edition-163.0b2-1-x86_64	firefox-developer-edition	compiled-in:1	0	1	1	1	/usr/lib/firefox-developer-edition/libxul.so
 flawz-0.4.1-2-x86_64	flawz	compiled-in:1	1	0	1	1	/usr/bin/flawz
 fnm-1.39.0-1-x86_64	fnm	compiled-in:1	1	1	1	1	/usr/bin/fnm
 ghidra-12.2-1-x86_64	ghidra	vendored-in-archive:2	1	1	0	2	/opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/data/jython-2.7.4/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem /opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/lib/jython-standalone-2.7.4.jar!Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem
@@ -66,9 +66,9 @@ gpac-1:26.07.0-3-x86_64	gpac	vendored-pem-file:1	1	1	1	1	/usr/share/gpac/res/ca-
 gradle-9.9.3-1-any	gradle	vendored-in-archive:2	0	1	0	2	/usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.p12 /usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.jks
 grafana-agent-0.44.8-1-x86_64	grafana-agent	compiled-in:1	1	1	1	1	/usr/bin/grafana-agent
 grafana-agentctl-0.44.8-1-x86_64	grafana-agentctl	compiled-in:1	1	1	1	1	/usr/bin/grafana-agentctl
-grafana-alloy-1.22.0-1-x86_64	grafana-alloy	compiled-in:1	1	1	1	1	/usr/bin/grafana-alloy
+grafana-alloy-1.22.1-1-x86_64	grafana-alloy	compiled-in:1	1	1	1	1	/usr/bin/grafana-alloy
 grpc-1.85.4-2-x86_64	grpc	vendored-pem-file:1	0	0	1	1	/usr/share/grpc/roots.pem
-gsoap-2.8.147-1-x86_64	gsoap	vendored-pem-file:1	1	1	1	1	/usr/share/gsoap/plugin/cacerts.c
+gsoap-2.8.148-1-x86_64	gsoap	vendored-pem-file:1	1	1	1	1	/usr/share/gsoap/plugin/cacerts.c
 gst-plugin-burn-0.15.4-3-x86_64	gst-plugin-burn	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstburn.so
 gst-plugin-deepgram-0.15.4-3-x86_64	gst-plugin-deepgram	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstdeepgram.so
 gst-plugin-rswebrtc-0.15.4-3-x86_64	gst-plugin-rswebrtc	compiled-in:1	1	0	1	1	/usr/lib/gstreamer-1.0/libgstrswebrtc.so
@@ -100,7 +100,7 @@ meilisearch-1:1.60.0-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilise
 metasploit-6.5.13-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-2-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
 mise-2026.12.6-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
-modrinth-app-0.24.0-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
+modrinth-app-0.24.1-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.5-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
 nethsm-0.12.2-1-x86_64	nethsm	compiled-in:1	0	0	1	1	/usr/bin/nethsm
@@ -155,7 +155,7 @@ rebels-in-the-sky-1.8.1-1-x86_64	rebels-in-the-sky	compiled-in:1	1	0	1	1	/usr/bi
 retroarch-1.22.2-6-x86_64	retroarch	compiled-in:1	0	1	0	1	/usr/bin/retroarch
 ruby-grpc-1.85.1-1-any	ruby-grpc	vendored-pem-file:1	0	0	1	1	/usr/lib/ruby/gems/3.4.0/gems/grpc-1.85.1/etc/roots.pem
 ruby-httpclient-2.8.3-13-any	ruby-httpclient	vendored-pem-file:2	0	1	0	2	/usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert.pem /usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert1024.pem
-rustdesk-1.5.4-1-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
+rustdesk-1.5.5-1-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
 rustypaste-cli-0.10.0-1-x86_64	rustypaste-cli	compiled-in:1	1	0	1	1	/usr/bin/rpaste
 sable-26.12.3-1-x86_64	sable	compiled-in:1	0	0	1	1	/usr/lib/sable/app.asar.unpacked/dist/sable_node.node
 samply-0.13.1-1-x86_64	samply	compiled-in:1	1	1	1	1	/usr/bin/samply
@@ -187,7 +187,7 @@ tealdeer-1.9.1-1-x86_64	tealdeer	compiled-in:1	0	0	1	1	/usr/bin/tldr
 teamspeak3-3.6.2-7-x86_64	teamspeak3	compiled-in:2	1	1	0	2	/opt/teamspeak3/libQt5WebEngineCore.so.5 /opt/teamspeak3/ts3client_linux_amd64
 teamtype-0.9.3-1-x86_64	teamtype	compiled-in:1	0	0	1	1	/usr/bin/teamtype
 television-0.15.9-1-x86_64	television	compiled-in:1	1	0	1	1	/usr/bin/tv
-tensorboard-2.21.0-1-x86_64	tensorboard	compiled-in:1	1	1	0	1	/usr/lib/python3.14/site-packages/tensorboard_data_server/bin/server
+tensorboard-2.22.0-1-x86_64	tensorboard	compiled-in:1	1	1	0	1	/usr/lib/python3.14/site-packages/tensorboard_data_server/bin/server
 testssl.sh-3.2.5-1-any	testssl.sh	vendored-pem-file:5	1	1	1	5	/usr/share/testssl.sh/etc/Apple.pem /usr/share/testssl.sh/etc/Java.pem /usr/share/testssl.sh/etc/Linux.pem
 thunderbird-161.0-1-x86_64	thunderbird	compiled-in:1	0	1	1	1	/usr/lib/thunderbird/libxul.so
 tinymist-1:0.15.14-1-x86_64	tinymist	compiled-in:1	1	0	1	1	/usr/bin/tinymist
@@ -198,7 +198,7 @@ unrealircd-6.2.8-1-x86_64	unrealircd	vendored-pem-file:1	0	0	1	1	/etc/unrealircd
 uv-0.13.13-1-x86_64	uv	compiled-in:1	0	0	1	1	/usr/bin/uv
 varlink-http-bridge-0.1.0-1-x86_64	varlink-http-bridge	compiled-in:1	0	0	1	1	/usr/bin/varlink-httpd
 vector-0.57.0-1-x86_64	vector	compiled-in:1	1	1	1	1	/usr/bin/vector
-vivaldi-8.3.4191.55-1-x86_64	vivaldi	compiled-in:1	1	1	1	1	/opt/vivaldi/vivaldi-bin
+vivaldi-8.3.4191.57-1-x86_64	vivaldi	compiled-in:1	1	1	1	1	/opt/vivaldi/vivaldi-bin
 vl-convert-1.9.0-2-x86_64	vl-convert	compiled-in:1	1	1	1	1	/usr/bin/vl-convert
 vortix-0.4.3-1-x86_64	vortix	compiled-in:1	1	0	1	1	/usr/bin/vortix
 wasm-bindgen-0.2.130-1-x86_64	wasm-bindgen	compiled-in:1	0	0	1	1	/usr/bin/wasm-bindgen-test-runner
@@ -212,7 +212,7 @@ wp-cli-3.0.1-1-any	wp-cli	vendored-pem-file:1	0	0	1	1	/usr/bin/wp
 xbuild-0.2.0-3-x86_64	xbuild	compiled-in:1	1	1	0	1	/usr/bin/x
 xlinks-2.30-3-x86_64	xlinks	compiled-in:1	1	1	0	1	/usr/bin/xlinks
 zaproxy-2.17.0-4-any	zaproxy	vendored-in-archive:4	1	0	1	4	/usr/share/zaproxy/plugin/selenium-release-15.43.0.zap!libs/selenium-manager-4.39.0.jar!org/openqa/selenium/manager/linux/selenium-manager /usr/share/zaproxy/plugin/selenium-release-15.43.0.zap!libs/selenium-manager-4.39.0.jar!org/openqa/selenium/manager/macos/selenium-manager /usr/share/zaproxy/plugin/selenium-release-15.43.0.zap!libs/selenium-manager-4.39.0.jar!org/openqa/selenium/manager/windows/selenium-manager.exe
-zed-1.31.0-1-x86_64	zed	compiled-in:1	0	1	1	1	/usr/lib/zed/zed-editor
+zed-1.32.0-1-x86_64	zed	compiled-in:1	0	1	1	1	/usr/lib/zed/zed-editor
 zeroclaw-0.9.0-1-x86_64	zeroclaw	compiled-in:1	0	0	1	1	/usr/bin/zeroclaw
 zeroclaw-acp-bridge-0.9.0-1-x86_64	zeroclaw-acp-bridge	compiled-in:1	0	0	1	1	/usr/bin/zeroclaw-acp-bridge
 zerocode-0.9.0-1-x86_64	zerocode	compiled-in:1	0	0	1	1	/usr/bin/zerocode
