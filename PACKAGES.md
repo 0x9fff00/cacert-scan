@@ -151,7 +151,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **marmite** — `/usr/bin/marmite`
 - [ ] **matrix-authentication-service** — `/usr/bin/mas-cli`
 - [ ] **matugen** — `/usr/bin/matugen` · includes ECC G3 · includes AAA
-- [ ] **maturin** — `/usr/bin/maturin` · includes ECC G3
+- [ ] **maturin** — `/usr/bin/maturin`
 - [ ] **md-tui** — `/usr/bin/md-tui`
 - [ ] **mdfried** — `/usr/bin/mdfried` · includes ECC G3 · includes AAA
 - [ ] **meilisearch** — `/usr/bin/meilisearch` · includes ECC G3
