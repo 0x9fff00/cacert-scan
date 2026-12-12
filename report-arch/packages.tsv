@@ -53,7 +53,7 @@ esp-generate-2.0.0-1-x86_64	esp-generate	compiled-in:1	1	0	1	1	/usr/bin/esp-gene
 espflash-4.7.0-1-x86_64	espflash	compiled-in:2	0	0	1	2	/usr/bin/cargo-espflash /usr/bin/espflash
 espup-0.19.0-1-x86_64	espup	compiled-in:1	0	0	1	1	/usr/bin/espup
 firefox-162.0-1-x86_64	firefox	compiled-in:1	0	1	1	1	/usr/lib/firefox/libxul.so
-firefox-developer-edition-163.0b2-1-x86_64	firefox-developer-edition	compiled-in:1	0	1	1	1	/usr/lib/firefox-developer-edition/libxul.so
+firefox-developer-edition-163.0b3-1-x86_64	firefox-developer-edition	compiled-in:1	0	1	1	1	/usr/lib/firefox-developer-edition/libxul.so
 flawz-0.4.1-2-x86_64	flawz	compiled-in:1	1	0	1	1	/usr/bin/flawz
 fnm-1.39.0-1-x86_64	fnm	compiled-in:1	1	1	1	1	/usr/bin/fnm
 ghidra-12.2-1-x86_64	ghidra	vendored-in-archive:2	1	1	0	2	/opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/data/jython-2.7.4/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem /opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/lib/jython-standalone-2.7.4.jar!Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem
@@ -61,7 +61,7 @@ git-cliff-2.14.2-1-x86_64	git-cliff	compiled-in:1	1	0	1	1	/usr/bin/git-cliff
 gitlab-19.6.3-1-x86_64	gitlab	vendored-in-archive:9,compiled-in:7,vendored-pem-file:5	1	1	1	21	/usr/bin/gitlab-workhorse /usr/bin/gitlab-zip-cat /usr/bin/gitlab-zip-metadata
 gitlab-runner-19.6.2-1-x86_64	gitlab-runner	vendored-in-archive:4	0	0	1	4	/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.2.tar.xz!unxz /usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.2.tar.xz!unxz!etc/ssl/certs/ca-certificates.crt /usr/lib/gitlab-runner/helper-images/prebuilt-ubuntu-x86_64-19.6.2.tar.xz!unxz
 gnustep-base-1.32.0-1-x86_64	gnustep-base	vendored-pem-file:1	0	1	0	1	/usr/lib/GNUstep/Libraries/gnustep-base/Versions/1.32/Resources/GSTLS/ca-certificates.crt
-google-cloud-cli-594.0.1-2-x86_64	google-cloud-cli	vendored-pem-file:7	0	0	1	7	/opt/google-cloud-cli/lib/third_party/botocore/cacert.pem /opt/google-cloud-cli/lib/third_party/certifi/cacert.pem /opt/google-cloud-cli/lib/third_party/httplib2/python2/httplib2/cacerts.txt
+google-cloud-cli-595.0.0-1-x86_64	google-cloud-cli	vendored-pem-file:7	0	0	1	7	/opt/google-cloud-cli/lib/third_party/botocore/cacert.pem /opt/google-cloud-cli/lib/third_party/certifi/cacert.pem /opt/google-cloud-cli/lib/third_party/httplib2/python2/httplib2/cacerts.txt
 gpac-1:26.07.0-3-x86_64	gpac	vendored-pem-file:1	1	1	1	1	/usr/share/gpac/res/ca-bundle.crt
 gradle-9.9.3-1-any	gradle	vendored-in-archive:2	0	1	0	2	/usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.p12 /usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.jks
 grafana-agent-0.44.8-1-x86_64	grafana-agent	compiled-in:1	1	1	1	1	/usr/bin/grafana-agent
@@ -100,7 +100,7 @@ meilisearch-1:1.60.0-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilise
 metasploit-6.5.13-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-2-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
 mise-2026.12.6-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
-modrinth-app-0.24.1-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
+modrinth-app-0.24.2-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.5-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
 nethsm-0.12.2-1-x86_64	nethsm	compiled-in:1	0	0	1	1	/usr/bin/nethsm
@@ -108,7 +108,7 @@ nethsm-cli-0.10.0-1-x86_64	nethsm-cli	compiled-in:1	1	0	1	1	/usr/bin/nethsm
 nethsm-pkcs11-3.0.1-1-x86_64	nethsm-pkcs11	compiled-in:1	0	0	1	1	/usr/lib/pkcs11/libnethsm_pkcs11.so
 netsurf-3.11-13-x86_64	netsurf	vendored-pem-file:1	1	1	1	1	/usr/share/netsurf/ca-bundle.txt
 nextcloud-35.0.4-1-any	nextcloud	vendored-pem-file:1	0	0	1	1	/usr/share/webapps/nextcloud/resources/config/ca-bundle.crt
-nextcloud-app-notify_push-1.4.2-1-x86_64	nextcloud-app-notify_push	compiled-in:1	0	0	1	1	/usr/share/webapps/nextcloud/apps/notify_push/bin/x86_64/notify_push
+nextcloud-app-notify_push-1.5.0-1-x86_64	nextcloud-app-notify_push	compiled-in:1	0	0	1	1	/usr/share/webapps/nextcloud/apps/notify_push/bin/x86_64/notify_push
 nim-2.4.2-1-x86_64	nim	compiled-in:1	0	0	1	1	/usr/bin/nimble
 nmap-7.993-2-x86_64	nmap	vendored-pem-file:1	1	0	1	1	/usr/share/ncat/ca-bundle.crt
 nodejs-26.15.0-1-x86_64	nodejs	compiled-in:1	0	0	1	1	/usr/bin/node
@@ -120,7 +120,7 @@ numa-0.25.2-1-x86_64	numa	compiled-in:1	0	0	1	1	/usr/bin/numa
 numbat-1.24.0-1-x86_64	numbat	compiled-in:1	1	0	1	1	/usr/bin/numbat
 nushell-0.117.0-2-x86_64	nushell	compiled-in:1	0	0	1	1	/usr/bin/nu
 oculante-0.9.6-1-x86_64	oculante	compiled-in:1	1	0	1	1	/usr/bin/oculante
-openai-codex-0.177.1-1-x86_64	openai-codex	compiled-in:3	0	0	1	3	/usr/lib/openai-codex/bin/codex /usr/lib/openai-codex/bin/codex-code-mode-host /usr/lib/openai-codex/bin/codex-responses-api-proxy
+openai-codex-0.177.3-1-x86_64	openai-codex	compiled-in:3	0	0	1	3	/usr/lib/openai-codex/bin/codex /usr/lib/openai-codex/bin/codex-code-mode-host /usr/lib/openai-codex/bin/codex-responses-api-proxy
 opencode-2.5.0-1-x86_64	opencode	compiled-in:1	0	0	1	1	/usr/bin/opencode
 opendeck-2.14.3-1-x86_64	opendeck	compiled-in:1	1	0	1	1	/usr/bin/opendeck
 openfire-5.1.2-1-any	openfire	vendored-keystore:1	1	1	1	1	/etc/openfire/security/truststore
@@ -155,7 +155,7 @@ rebels-in-the-sky-1.8.1-1-x86_64	rebels-in-the-sky	compiled-in:1	1	0	1	1	/usr/bi
 retroarch-1.22.2-6-x86_64	retroarch	compiled-in:1	0	1	0	1	/usr/bin/retroarch
 ruby-grpc-1.85.1-1-any	ruby-grpc	vendored-pem-file:1	0	0	1	1	/usr/lib/ruby/gems/3.4.0/gems/grpc-1.85.1/etc/roots.pem
 ruby-httpclient-2.8.3-13-any	ruby-httpclient	vendored-pem-file:2	0	1	0	2	/usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert.pem /usr/lib/ruby/gems/3.4.0/gems/httpclient-2.8.3/lib/httpclient/cacert1024.pem
-rustdesk-1.5.5-1-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
+rustdesk-1.5.5-2-x86_64	rustdesk	compiled-in:1	0	0	1	1	/usr/lib/rustdesk/lib/librustdesk.so
 rustypaste-cli-0.10.0-1-x86_64	rustypaste-cli	compiled-in:1	1	0	1	1	/usr/bin/rpaste
 sable-26.12.3-1-x86_64	sable	compiled-in:1	0	0	1	1	/usr/lib/sable/app.asar.unpacked/dist/sable_node.node
 samply-0.13.1-1-x86_64	samply	compiled-in:1	1	1	1	1	/usr/bin/samply
@@ -163,7 +163,7 @@ sccache-0.19.0-2-x86_64	sccache	compiled-in:2	1	0	1	2	/usr/bin/sccache /usr/bin/
 schemacrawler-18.0.5-1-any	schemacrawler	vendored-in-archive:1	1	0	1	1	/opt/schemacrawler/lib/python-resources-25.6.5.1.jar!META-INF/resources/libpython/ensurepip/_bundled/pip-26.1.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 selene-0.33.0-1-x86_64	selene	compiled-in:1	1	1	1	1	/usr/bin/selene
 sendme-0.37.2-1-x86_64	sendme	compiled-in:1	0	0	1	1	/usr/bin/sendme
-servo-0.8.0-2-x86_64	servo	compiled-in:1	0	0	1	1	/usr/lib/servo/servoshell
+servo-0.9.0-1-x86_64	servo	compiled-in:1	0	0	1	1	/usr/lib/servo/servoshell
 shadowsocks-rust-1.25.0-1-x86_64	shadowsocks-rust	compiled-in:4	1	0	1	4	/usr/bin/sslocal /usr/bin/ssmanager /usr/bin/ssserver
 signal-desktop-8.38.0-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/signal-desktop/signal-desktop
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
@@ -189,13 +189,13 @@ teamtype-0.9.3-1-x86_64	teamtype	compiled-in:1	0	0	1	1	/usr/bin/teamtype
 television-0.15.9-1-x86_64	television	compiled-in:1	1	0	1	1	/usr/bin/tv
 tensorboard-2.22.0-1-x86_64	tensorboard	compiled-in:1	1	1	0	1	/usr/lib/python3.14/site-packages/tensorboard_data_server/bin/server
 testssl.sh-3.2.5-1-any	testssl.sh	vendored-pem-file:5	1	1	1	5	/usr/share/testssl.sh/etc/Apple.pem /usr/share/testssl.sh/etc/Java.pem /usr/share/testssl.sh/etc/Linux.pem
-thunderbird-161.0-1-x86_64	thunderbird	compiled-in:1	0	1	1	1	/usr/lib/thunderbird/libxul.so
+thunderbird-162.0-1-x86_64	thunderbird	compiled-in:1	0	1	1	1	/usr/lib/thunderbird/libxul.so
 tinymist-1:0.15.14-1-x86_64	tinymist	compiled-in:1	1	0	1	1	/usr/bin/tinymist
 treemd-0.12.0-1-x86_64	treemd	compiled-in:1	0	0	1	1	/usr/bin/treemd
 tuicr-0.30.0-1-x86_64	tuicr	compiled-in:1	0	0	1	1	/usr/bin/tuicr
 turbo-2.9.16-2-x86_64	turbo	compiled-in:1	1	0	1	1	/usr/bin/turbo
 unrealircd-6.2.8-1-x86_64	unrealircd	vendored-pem-file:1	0	0	1	1	/etc/unrealircd/tls/curl-ca-bundle.crt
-uv-0.13.14-1-x86_64	uv	compiled-in:1	0	0	1	1	/usr/bin/uv
+uv-0.13.15-1-x86_64	uv	compiled-in:1	0	0	1	1	/usr/bin/uv
 varlink-http-bridge-0.1.0-1-x86_64	varlink-http-bridge	compiled-in:1	0	0	1	1	/usr/bin/varlink-httpd
 vector-0.57.0-1-x86_64	vector	compiled-in:1	1	1	1	1	/usr/bin/vector
 vivaldi-8.3.4191.57-1-x86_64	vivaldi	compiled-in:1	1	1	1	1	/opt/vivaldi/vivaldi-bin
