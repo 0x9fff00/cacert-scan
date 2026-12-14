@@ -33,7 +33,7 @@ deltachat-rpc-server-2.69.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	
 deno-2.9.9-2-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
 dioxus-cli-0.7.12-1-x86_64	dioxus-cli	compiled-in:1	1	0	1	1	/usr/bin/dx
 discord-1:1.0.174-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
-dotnet-sdk-10.0-10.0.14.sdk114-2-x86_64	dotnet-sdk-10.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.114/trustedroots/timestampctl.pem
+dotnet-sdk-10.0-10.0.16.sdk116-1-x86_64	dotnet-sdk-10.0	vendored-pem-file:2	0	0	0	2	/usr/share/dotnet/sdk/10.0.116/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.116/trustedroots/timestampctl.pem
 dotnet-sdk-10.0.14.sdk114-2-x86_64	dotnet-sdk	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.114/trustedroots/timestampctl.pem
 dotnet-sdk-8.0-8.0.34.sdk134-1-x86_64	dotnet-sdk-8.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/8.0.134/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/8.0.134/trustedroots/timestampctl.pem
 dprint-0.67.1-1-x86_64	dprint	compiled-in:1	0	0	1	1	/usr/bin/dprint
@@ -58,7 +58,7 @@ flawz-0.4.1-2-x86_64	flawz	compiled-in:1	1	0	1	1	/usr/bin/flawz
 fnm-1.39.0-1-x86_64	fnm	compiled-in:1	1	1	1	1	/usr/bin/fnm
 ghidra-12.2-1-x86_64	ghidra	vendored-in-archive:2	1	1	0	2	/opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/data/jython-2.7.4/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem /opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/lib/jython-standalone-2.7.4.jar!Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 git-cliff-2.14.2-1-x86_64	git-cliff	compiled-in:1	1	0	1	1	/usr/bin/git-cliff
-gitlab-19.6.3-1-x86_64	gitlab	vendored-in-archive:9,compiled-in:7,vendored-pem-file:5	1	1	1	21	/usr/bin/gitlab-workhorse /usr/bin/gitlab-zip-cat /usr/bin/gitlab-zip-metadata
+gitlab-19.6.3-2-x86_64	gitlab	vendored-in-archive:9,compiled-in:7,vendored-pem-file:5	1	1	1	21	/usr/bin/gitlab-workhorse /usr/bin/gitlab-zip-cat /usr/bin/gitlab-zip-metadata
 gitlab-runner-19.6.2-1-x86_64	gitlab-runner	vendored-in-archive:4	0	0	1	4	/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.2.tar.xz!unxz /usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.2.tar.xz!unxz!etc/ssl/certs/ca-certificates.crt /usr/lib/gitlab-runner/helper-images/prebuilt-ubuntu-x86_64-19.6.2.tar.xz!unxz
 gnustep-base-1.32.0-1-x86_64	gnustep-base	vendored-pem-file:1	0	1	0	1	/usr/lib/GNUstep/Libraries/gnustep-base/Versions/1.32/Resources/GSTLS/ca-certificates.crt
 google-cloud-cli-595.0.0-1-x86_64	google-cloud-cli	vendored-pem-file:7	0	0	1	7	/opt/google-cloud-cli/lib/third_party/botocore/cacert.pem /opt/google-cloud-cli/lib/third_party/certifi/cacert.pem /opt/google-cloud-cli/lib/third_party/httplib2/python2/httplib2/cacerts.txt
@@ -89,7 +89,7 @@ legba-1.3.0-2-x86_64	legba	compiled-in:1	1	1	1	1	/usr/bin/legba
 libressl-4.4.1-1-x86_64	libressl	vendored-pem-file:1	0	0	1	1	/etc/libressl/cert.pem
 librewolf-162.0.0_1-1-x86_64	librewolf	compiled-in:1	0	1	1	1	/usr/lib/librewolf/libxul.so
 links-2.30-3-x86_64	links	compiled-in:1	1	1	0	1	/usr/bin/links
-llmfit-1.1.23-1-x86_64	llmfit	compiled-in:1	0	0	1	1	/usr/bin/llmfit
+llmfit-1.1.24-1-x86_64	llmfit	compiled-in:1	0	0	1	1	/usr/bin/llmfit
 marmite-0.4.3-1-x86_64	marmite	compiled-in:1	0	0	1	1	/usr/bin/marmite
 matrix-authentication-service-1.31.0-1-x86_64	matrix-authentication-service	compiled-in:1	0	0	1	1	/usr/bin/mas-cli
 matugen-4.2.0-1-x86_64	matugen	compiled-in:1	1	1	1	1	/usr/bin/matugen
@@ -141,7 +141,7 @@ pypy3-8.1.1-1-x86_64	pypy3	vendored-in-archive:1	1	1	1	1	/opt/pypy3/lib/pypy3.12
 python-3.14.10-1-x86_64	python	vendored-in-archive:1	0	0	1	1	/usr/lib/python3.14/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 python-botocore-1.43.108-1-any	python-botocore	vendored-pem-file:1	0	1	0	1	/usr/lib/python3.14/site-packages/botocore/cacert.pem
 python-grpcio-1.85.4-2-x86_64	python-grpcio	vendored-pem-file:1	0	0	1	1	/usr/lib/python3.14/site-packages/grpc/_cython/_credentials/roots.pem
-python-pip-26.3-1-any	python-pip	vendored-pem-file:1	0	0	1	1	/usr/lib/python3.14/site-packages/pip/_vendor/certifi/cacert.pem
+python-pip-26.3.1-1-any	python-pip	vendored-pem-file:1	0	0	1	1	/usr/lib/python3.14/site-packages/pip/_vendor/certifi/cacert.pem
 python-primp-2.0.2-1-x86_64	python-primp	compiled-in:1	0	0	1	1	/usr/lib/python3.14/site-packages/primp/primp.abi3.so
 python-proton-vpn-api-core-6.2.0-1-x86_64	python-proton-vpn-api-core	compiled-in:2	0	0	1	2	/usr/lib/nm-protun-service /usr/lib/python3.14/site-packages/proton/vpn/platform.abi3.so
 python-virtualenv-21.14.7-1-any	python-virtualenv	vendored-in-archive:2	1	0	1	2	/usr/lib/python3.14/site-packages/virtualenv/seed/wheels/embed/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem /usr/lib/python3.14/site-packages/virtualenv/seed/wheels/embed/pip-26.2.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
@@ -169,12 +169,12 @@ signal-desktop-8.38.0-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/sig
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
 sing-box-1.14.9-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-1-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
-smolvm-1.41.0-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
+smolvm-1.41.1-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
 snapper-fmt-0.12.0-1-x86_64	snapper-fmt	compiled-in:1	1	1	1	1	/usr/bin/snapper-fmt
 solr-10.1.0-1-any	solr	vendored-in-archive:2	0	1	0	2	/usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
 sshx-0.4.1-2-x86_64	sshx	compiled-in:2	1	1	1	2	/usr/bin/sshx /usr/bin/sshx-server
-stalwart-1.2.4-1-x86_64	stalwart	compiled-in:1	0	1	1	1	/usr/bin/stalwart
+stalwart-1.3.0-1-x86_64	stalwart	compiled-in:1	0	1	1	1	/usr/bin/stalwart
 stalwart-proxy-2.0.0-1-x86_64	stalwart-proxy	compiled-in:1	0	0	1	1	/usr/bin/stalwart-proxy
 supertuxkart-1.5-2-x86_64	supertuxkart	vendored-pem-file:1	1	1	0	1	/usr/share/supertuxkart/data/cacert.pem
 symposium-0.7.0-1-x86_64	symposium	compiled-in:1	1	0	1	1	/usr/bin/cargo-agents
@@ -191,7 +191,7 @@ tensorboard-2.22.0-1-x86_64	tensorboard	compiled-in:1	1	1	0	1	/usr/lib/python3.1
 testssl.sh-3.2.5-1-any	testssl.sh	vendored-pem-file:5	1	1	1	5	/usr/share/testssl.sh/etc/Apple.pem /usr/share/testssl.sh/etc/Java.pem /usr/share/testssl.sh/etc/Linux.pem
 thunderbird-162.0-1-x86_64	thunderbird	compiled-in:1	0	1	1	1	/usr/lib/thunderbird/libxul.so
 tinymist-1:0.15.14-1-x86_64	tinymist	compiled-in:1	1	0	1	1	/usr/bin/tinymist
-treemd-0.12.0-1-x86_64	treemd	compiled-in:1	0	0	1	1	/usr/bin/treemd
+treemd-0.13.0-1-x86_64	treemd	compiled-in:1	0	0	1	1	/usr/bin/treemd
 tuicr-0.31.0-1-x86_64	tuicr	compiled-in:1	0	0	1	1	/usr/bin/tuicr
 turbo-2.9.16-2-x86_64	turbo	compiled-in:1	1	0	1	1	/usr/bin/turbo
 unrealircd-6.2.8-1-x86_64	unrealircd	vendored-pem-file:1	0	0	1	1	/etc/unrealircd/tls/curl-ca-bundle.crt

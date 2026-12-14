@@ -9,7 +9,7 @@ Fix: Replace the file with a symlink to `${cacert}/etc/ssl/certs/ca-bundle.crt`,
 - [ ] **code** — `/usr/lib/code/node_modules.asar` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **composer** — `/usr/bin/composer`
 - [ ] **dotnet-sdk** — `/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
-- [ ] **dotnet-sdk-10.0** — `/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
+- [ ] **dotnet-sdk-10.0** — `/usr/share/dotnet/sdk/10.0.116/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022
 - [ ] **dotnet-sdk-8.0** — `/usr/share/dotnet/sdk/8.0.134/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **ejabberd** — `/usr/lib/pkix-1.0.10/priv/cacert.pem` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **gitlab** — `/usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/gems/grpc-1.81.1/etc/roots.pem` (+4 more) · includes ECC G3 · includes AAA
