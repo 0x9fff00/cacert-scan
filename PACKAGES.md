@@ -8,7 +8,7 @@ Fix: Replace the file with a symlink to `${cacert}/etc/ssl/certs/ca-bundle.crt`,
 - [ ] **ca-certificates-mozilla** — `/usr/share/ca-certificates/trust-source/mozilla.trust.p11-kit` · includes AAA
 - [ ] **code** — `/usr/lib/code/node_modules.asar` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **composer** — `/usr/bin/composer`
-- [ ] **dotnet-sdk** — `/usr/share/dotnet/sdk/10.0.114/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
+- [ ] **dotnet-sdk** — `/usr/share/dotnet/sdk/11.0.101/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022
 - [ ] **dotnet-sdk-10.0** — `/usr/share/dotnet/sdk/10.0.116/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022
 - [ ] **dotnet-sdk-8.0** — `/usr/share/dotnet/sdk/8.0.134/trustedroots/codesignctl.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **ejabberd** — `/usr/lib/pkix-1.0.10/priv/cacert.pem` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
