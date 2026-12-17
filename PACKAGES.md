@@ -46,7 +46,7 @@ Fix: Patch the bundle inside the archive at build time, or patch the code to use
 
 - [ ] **ghidra** — `/opt/ghidra/Extensions/Ghidra/ghidra_12.2_DEV_20261110_Jython.zip!Jython/data/jython-2.7.4/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem` (+1 more) · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **gitlab** — `/usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/cache/excon-1.8.0.gem!data.tar.gz!gunzip` (+8 more) · includes ECC G3 · includes AAA
-- [ ] **gitlab-runner** — `/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64-19.6.2.tar.xz!unxz` (+3 more)
+- [ ] **gitlab-runner** — `/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64.tar.xz!unxz` (+3 more)
 - [ ] **gradle** — `/usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **intellij-idea-oss** — `/usr/share/idea/plugins/gradle-plugin/lib/intellij.libraries.gradle.jar!org/gradle/internal/impldep/com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **jadx** — `/usr/share/java/jadx/lib/jadx-1.5.6-all.jar!libj2v8_linux_x86_64.so` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
@@ -73,7 +73,7 @@ Fix: Generate the keystore from `${cacert}/etc/ssl/certs/ca-bundle.crt` at build
 - [ ] **openfire** — `/etc/openfire/security/truststore` · includes ECC G3 · includes AAA
 - [ ] **pycharm-community-edition** — `/usr/share/pycharm/jbr/lib/security/cacerts`
 
-### Compiled into a binary (172)
+### Compiled into a binary (173)
 
 Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`, NSS from cacert), or bump the embedded root crate.
 
@@ -247,6 +247,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **zeroclaw** — `/usr/bin/zeroclaw`
 - [ ] **zeroclaw-acp-bridge** — `/usr/bin/zeroclaw-acp-bridge`
 - [ ] **zerocode** — `/usr/bin/zerocode`
+- [ ] **zestbay** — `/usr/bin/zestbay`
 - [ ] **zigbee2mqtt** — `/usr/share/webapps/zigbee2mqtt/node_modules/.pnpm/@biomejs+cli-linux-x64@2.6.9/node_modules/@biomejs/cli-linux-x64/biome`
 - [ ] **zotero** — `/usr/lib/zotero/libxul.so` · includes ECC G3 · includes AAA
 
