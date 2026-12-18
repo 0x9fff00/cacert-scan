@@ -101,7 +101,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **clamui** — `/usr/bin/clamui` (+2 more)
 - [ ] **cloudflare-speed-cli** — `/usr/bin/cloudflare-speed-cli` · includes ECC G3
 - [ ] **code** — `/usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/lxc-exec` (+1 more) · includes ECC G3
-- [ ] **codebook-lsp** — `/usr/bin/codebook-lsp` · includes ECC G3
+- [ ] **codebook-lsp** — `/usr/bin/codebook-lsp`
 - [ ] **deltachat-rpc-server** — `/usr/bin/deltachat-rpc-server`
 - [ ] **deno** — `/usr/bin/deno`
 - [ ] **dioxus-cli** — `/usr/bin/dx` · includes ECC G3
