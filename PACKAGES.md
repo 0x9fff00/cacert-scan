@@ -14,7 +14,7 @@ Fix: Replace the file with a symlink to `${cacert}/etc/ssl/certs/ca-bundle.crt`,
 - [ ] **ejabberd** — `/usr/lib/pkix-1.0.10/priv/cacert.pem` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **gitlab** — `/usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/gems/grpc-1.81.1/etc/roots.pem` (+4 more) · includes ECC G3 · includes AAA
 - [ ] **gnustep-base** — `/usr/lib/GNUstep/Libraries/gnustep-base/Versions/1.32/Resources/GSTLS/ca-certificates.crt` · stale bundle, no SSL.com 2022 · includes AAA
-- [ ] **google-cloud-cli** — `/opt/google-cloud-cli/lib/third_party/certifi/cacert.pem` (+6 more)
+- [ ] **google-cloud-cli** — `/opt/google-cloud-cli/lib/third_party/certifi/cacert.pem` (+5 more)
 - [ ] **gpac** — `/usr/share/gpac/res/ca-bundle.crt` · includes ECC G3 · includes AAA
 - [ ] **grpc** — `/usr/share/grpc/roots.pem`
 - [ ] **gsoap** — `/usr/share/gsoap/plugin/cacerts.c` · includes ECC G3 · includes AAA
@@ -73,7 +73,7 @@ Fix: Generate the keystore from `${cacert}/etc/ssl/certs/ca-bundle.crt` at build
 - [ ] **openfire** — `/etc/openfire/security/truststore` · includes ECC G3 · includes AAA
 - [ ] **pycharm-community-edition** — `/usr/share/pycharm/jbr/lib/security/cacerts`
 
-### Compiled into a binary (173)
+### Compiled into a binary (174)
 
 Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`, NSS from cacert), or bump the embedded root crate.
 
@@ -176,6 +176,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **oculante** — `/usr/bin/oculante` · includes ECC G3
 - [ ] **openai-codex** — `/usr/lib/openai-codex/bin/codex` (+2 more)
 - [ ] **opencode** — `/usr/bin/opencode`
+- [ ] **opencode-desktop** — `/usr/bin/opencode-desktop`
 - [ ] **opendeck** — `/usr/bin/opendeck` · includes ECC G3
 - [ ] **openobserve** — `/usr/bin/openobserve`
 - [ ] **pixi** — `/usr/bin/pixi`
