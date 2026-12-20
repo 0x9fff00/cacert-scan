@@ -32,7 +32,7 @@ composer-2.11.4-1-any	composer	vendored-pem-file:1	0	0	1	1	/usr/bin/composer
 deltachat-rpc-server-2.69.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	/usr/bin/deltachat-rpc-server
 deno-2.9.9-2-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
 dioxus-cli-0.7.12-1-x86_64	dioxus-cli	compiled-in:1	1	0	1	1	/usr/bin/dx
-discord-1:1.0.176-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
+discord-1:1.0.176-2-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
 dotnet-sdk-10.0-10.0.16.sdk116-1-x86_64	dotnet-sdk-10.0	vendored-pem-file:2	0	0	0	2	/usr/share/dotnet/sdk/10.0.116/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.116/trustedroots/timestampctl.pem
 dotnet-sdk-11.0.1.sdk101-1-x86_64	dotnet-sdk	vendored-pem-file:2	0	0	0	2	/usr/share/dotnet/sdk/11.0.101/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/11.0.101/trustedroots/timestampctl.pem
 dotnet-sdk-8.0-8.0.34.sdk134-1-x86_64	dotnet-sdk-8.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/8.0.134/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/8.0.134/trustedroots/timestampctl.pem
@@ -75,7 +75,7 @@ gst-plugin-rswebrtc-0.15.4-3-x86_64	gst-plugin-rswebrtc	compiled-in:1	1	0	1	1	/u
 halp-0.2.0-2-x86_64	halp	compiled-in:1	1	1	1	1	/usr/bin/halp
 hazelnut-0.3.0-1-x86_64	hazelnut	compiled-in:1	1	0	1	1	/usr/bin/hazelnut
 health-0.95.0-7-x86_64	health	compiled-in:1	1	1	0	1	/usr/bin/dev.Cogitri.Health
-hieroglyphic-2.3.0-5-x86_64	hieroglyphic	compiled-in:1	1	0	1	1	/usr/bin/hieroglyphic
+hieroglyphic-2.3.0-6-x86_64	hieroglyphic	compiled-in:1	1	0	1	1	/usr/bin/hieroglyphic
 i3status-rust-0.40.1-2-x86_64	i3status-rust	compiled-in:1	1	0	1	1	/usr/bin/i3status-rs
 intel-oneapi-toolkit-2026.0.1.27+c9c3d3e3_ddb4_490e_bb41_6e9041ba32a7-3-x86_64	intel-oneapi-toolkit	compiled-in:2	1	1	1	2	/opt/intel/oneapi/vtune/2026.2/backend/bin64/amplxe-node /opt/intel/oneapi/vtune/2026.2/bin64/vtune-gui.bin
 intellij-idea-oss-2026.3.1-1-x86_64	intellij-idea-oss	compiled-in:2,vendored-in-archive:2,vendored-keystore:1	1	1	1	5	/usr/share/idea/jbr/lib/security/cacerts /usr/share/idea/plugins/gradle-plugin/lib/intellij.libraries.gradle.jar /usr/share/idea/plugins/gradle-plugin/lib/intellij.libraries.gradle.jar!org/gradle/internal/impldep/com/google/api/client/googleapis/google.p12
@@ -96,10 +96,10 @@ matugen-4.2.0-1-x86_64	matugen	compiled-in:1	1	1	1	1	/usr/bin/matugen
 maturin-1.16.0-1-x86_64	maturin	compiled-in:1	0	0	1	1	/usr/bin/maturin
 md-tui-0.11.2-1-x86_64	md-tui	compiled-in:1	0	0	1	1	/usr/bin/md-tui
 mdfried-0.22.8-1-x86_64	mdfried	compiled-in:1	1	1	1	1	/usr/bin/mdfried
-meilisearch-1:1.60.1-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
+meilisearch-1:1.60.2-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
 metasploit-6.5.13-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-2-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
-mise-2026.12.12-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
+mise-2026.12.13-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
 modrinth-app-0.24.2-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.6-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
@@ -172,7 +172,7 @@ sing-box-1.14.10-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-1-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
 smolvm-1.41.4-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
-snapper-fmt-0.12.0-1-x86_64	snapper-fmt	compiled-in:1	1	1	1	1	/usr/bin/snapper-fmt
+snapper-fmt-0.13.3-1-x86_64	snapper-fmt	compiled-in:1	1	1	1	1	/usr/bin/snapper-fmt
 solr-10.1.0-1-any	solr	vendored-in-archive:2	0	1	0	2	/usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
 sshx-0.4.1-2-x86_64	sshx	compiled-in:2	1	1	1	2	/usr/bin/sshx /usr/bin/sshx-server
 stalwart-1.3.1-1-x86_64	stalwart	compiled-in:1	0	1	1	1	/usr/bin/stalwart
@@ -217,6 +217,6 @@ zed-1.33.0-1-x86_64	zed	compiled-in:1	0	1	1	1	/usr/lib/zed/zed-editor
 zeroclaw-0.9.1-1-x86_64	zeroclaw	compiled-in:1	0	0	1	1	/usr/bin/zeroclaw
 zeroclaw-acp-bridge-0.9.1-1-x86_64	zeroclaw-acp-bridge	compiled-in:1	0	0	1	1	/usr/bin/zeroclaw-acp-bridge
 zerocode-0.9.1-1-x86_64	zerocode	compiled-in:1	0	0	1	1	/usr/bin/zerocode
-zestbay-1.5.4-1-x86_64	zestbay	compiled-in:1	0	0	1	1	/usr/bin/zestbay
+zestbay-1.6.3-1-x86_64	zestbay	compiled-in:1	0	0	1	1	/usr/bin/zestbay
 zigbee2mqtt-2.14.4-1-x86_64	zigbee2mqtt	compiled-in:1	0	0	1	1	/usr/share/webapps/zigbee2mqtt/node_modules/.pnpm/@biomejs+cli-linux-x64@2.6.9/node_modules/@biomejs/cli-linux-x64/biome
 zotero-10.0.10-1-x86_64	zotero	compiled-in:1	1	1	1	1	/usr/lib/zotero/libxul.so
