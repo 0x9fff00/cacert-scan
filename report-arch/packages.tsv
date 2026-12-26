@@ -29,7 +29,7 @@ cloudflare-speed-cli-1.0.12-1-x86_64	cloudflare-speed-cli	compiled-in:1	1	0	1	1	
 code-1.138.0-2-x86_64	code	compiled-in:2,vendored-pem-file:1	1	1	1	3	/usr/lib/code/node_modules.asar /usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/lxc-exec /usr/lib/code/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin/x64/wxc-exec.exe
 codebook-lsp-0.4.1-1-x86_64	codebook-lsp	compiled-in:1	0	0	1	1	/usr/bin/codebook-lsp
 composer-2.11.4-1-any	composer	vendored-pem-file:1	0	0	1	1	/usr/bin/composer
-deltachat-rpc-server-2.69.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	/usr/bin/deltachat-rpc-server
+deltachat-rpc-server-2.73.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	/usr/bin/deltachat-rpc-server
 deno-2.9.10-1-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
 dioxus-cli-0.7.12-1-x86_64	dioxus-cli	compiled-in:1	1	0	1	1	/usr/bin/dx
 discord-1:1.0.177-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
@@ -93,7 +93,7 @@ llmfit-1.1.27-1-x86_64	llmfit	compiled-in:1	0	0	1	1	/usr/bin/llmfit
 marmite-0.4.3-1-x86_64	marmite	compiled-in:1	0	0	1	1	/usr/bin/marmite
 matrix-authentication-service-1.31.1-1-x86_64	matrix-authentication-service	compiled-in:1	0	0	1	1	/usr/bin/mas-cli
 matugen-4.2.0-1-x86_64	matugen	compiled-in:1	1	1	1	1	/usr/bin/matugen
-maturin-1.16.0-1-x86_64	maturin	compiled-in:1	0	0	1	1	/usr/bin/maturin
+maturin-1.17.1-1-x86_64	maturin	compiled-in:1	0	0	1	1	/usr/bin/maturin
 md-tui-0.11.2-1-x86_64	md-tui	compiled-in:1	0	0	1	1	/usr/bin/md-tui
 mdfried-0.22.8-1-x86_64	mdfried	compiled-in:1	1	1	1	1	/usr/bin/mdfried
 meilisearch-1:1.60.2-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
@@ -170,9 +170,9 @@ signal-desktop-8.39.3-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/sig
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
 sing-box-1.14.11-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-2-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
-smolvm-1.45.0-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
+smolvm-1.45.7-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
-snapper-fmt-0.14.1-1-x86_64	snapper-fmt	compiled-in:1	0	0	1	1	/usr/bin/snapper-fmt
+snapper-fmt-0.14.2-1-x86_64	snapper-fmt	compiled-in:1	0	0	1	1	/usr/bin/snapper-fmt
 solr-10.1.0-1-any	solr	vendored-in-archive:2	0	1	0	2	/usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
 sshx-0.4.1-2-x86_64	sshx	compiled-in:2	1	1	1	2	/usr/bin/sshx /usr/bin/sshx-server
 stalwart-1.3.2-1-x86_64	stalwart	compiled-in:1	0	1	1	1	/usr/bin/stalwart
