@@ -86,7 +86,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **bigloo** — `/usr/lib/bigloo/4.7a/libbigloossl_s-4.7a.so` (+3 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **biome** — `/usr/bin/biome`
 - [ ] **bun** — `/usr/bin/bun`
-- [ ] **caddy** — `/usr/bin/caddy` · includes ECC G3
+- [ ] **caddy** — `/usr/bin/caddy`
 - [ ] **cargo-about** — `/usr/bin/cargo-about` · includes ECC G3
 - [ ] **cargo-edit** — `/usr/bin/cargo-upgrade`
 - [ ] **cargo-make** — `/usr/bin/makers` (+1 more) · includes ECC G3 · includes AAA

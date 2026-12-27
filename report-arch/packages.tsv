@@ -12,7 +12,7 @@ bigloo-4.7a-2-x86_64	bigloo	compiled-in:4	0	1	0	4	/usr/lib/bigloo/4.7a/libbigloo
 biome-2.6.12-1-x86_64	biome	compiled-in:1	0	0	1	1	/usr/bin/biome
 bun-1.4.5-1-x86_64	bun	compiled-in:1	0	0	1	1	/usr/bin/bun
 ca-certificates-mozilla-3.135-1-x86_64	ca-certificates-mozilla	vendored-pem-file:1	0	1	1	1	/usr/share/ca-certificates/trust-source/mozilla.trust.p11-kit
-caddy-2.11.7-1-x86_64	caddy	compiled-in:1	1	0	1	1	/usr/bin/caddy
+caddy-2.11.8-1-x86_64	caddy	compiled-in:1	0	0	1	1	/usr/bin/caddy
 cargo-about-0.8.4-2-x86_64	cargo-about	compiled-in:1	1	0	1	1	/usr/bin/cargo-about
 cargo-edit-0.13.14-1-x86_64	cargo-edit	compiled-in:1	0	0	1	1	/usr/bin/cargo-upgrade
 cargo-make-0.37.24-2-x86_64	cargo-make	compiled-in:2	1	1	1	2	/usr/bin/cargo-make /usr/bin/makers
@@ -32,7 +32,7 @@ composer-2.11.4-1-any	composer	vendored-pem-file:1	0	0	1	1	/usr/bin/composer
 deltachat-rpc-server-2.73.0-1-x86_64	deltachat-rpc-server	compiled-in:1	0	0	1	1	/usr/bin/deltachat-rpc-server
 deno-2.9.10-1-x86_64	deno	compiled-in:1	0	0	1	1	/usr/bin/deno
 dioxus-cli-0.7.12-1-x86_64	dioxus-cli	compiled-in:1	1	0	1	1	/usr/bin/dx
-discord-1:1.0.177-1-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
+discord-1:1.0.177-2-x86_64	discord	compiled-in:1	0	0	1	1	/usr/share/discord/updater_bootstrap
 dotnet-sdk-10.0-10.0.16.sdk116-1-x86_64	dotnet-sdk-10.0	vendored-pem-file:2	0	0	0	2	/usr/share/dotnet/sdk/10.0.116/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/10.0.116/trustedroots/timestampctl.pem
 dotnet-sdk-11.0.1.sdk101-1-x86_64	dotnet-sdk	vendored-pem-file:2	0	0	0	2	/usr/share/dotnet/sdk/11.0.101/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/11.0.101/trustedroots/timestampctl.pem
 dotnet-sdk-8.0-8.0.34.sdk134-1-x86_64	dotnet-sdk-8.0	vendored-pem-file:2	1	1	0	2	/usr/share/dotnet/sdk/8.0.134/trustedroots/codesignctl.pem /usr/share/dotnet/sdk/8.0.134/trustedroots/timestampctl.pem
@@ -61,7 +61,7 @@ git-cliff-2.14.2-1-x86_64	git-cliff	compiled-in:1	1	0	1	1	/usr/bin/git-cliff
 gitlab-19.7.0-1-x86_64	gitlab	vendored-in-archive:9,compiled-in:7,vendored-pem-file:5	1	1	1	21	/usr/bin/gitlab-workhorse /usr/bin/gitlab-zip-cat /usr/bin/gitlab-zip-metadata
 gitlab-runner-19.7.0-1-x86_64	gitlab-runner	vendored-in-archive:4	0	0	1	4	/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64.tar.xz!unxz /usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64.tar.xz!unxz!etc/ssl/certs/ca-certificates.crt /usr/lib/gitlab-runner/helper-images/prebuilt-ubuntu-x86_64.tar.xz!unxz
 gnustep-base-1.32.0-1-x86_64	gnustep-base	vendored-pem-file:1	0	1	0	1	/usr/lib/GNUstep/Libraries/gnustep-base/Versions/1.32/Resources/GSTLS/ca-certificates.crt
-google-cloud-cli-596.0.1-1-x86_64	google-cloud-cli	vendored-pem-file:6	0	0	1	6	/opt/google-cloud-cli/lib/third_party/botocore/cacert.pem /opt/google-cloud-cli/lib/third_party/certifi/cacert.pem /opt/google-cloud-cli/lib/third_party/httplib2/python2/httplib2/cacerts.txt
+google-cloud-cli-596.0.2-1-x86_64	google-cloud-cli	vendored-pem-file:6	0	0	1	6	/opt/google-cloud-cli/lib/third_party/botocore/cacert.pem /opt/google-cloud-cli/lib/third_party/certifi/cacert.pem /opt/google-cloud-cli/lib/third_party/httplib2/python2/httplib2/cacerts.txt
 gpac-1:26.07.0-3-x86_64	gpac	vendored-pem-file:1	1	1	1	1	/usr/share/gpac/res/ca-bundle.crt
 gradle-9.9.3-1-any	gradle	vendored-in-archive:2	0	1	0	2	/usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.p12 /usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.jks
 grafana-agent-0.44.8-1-x86_64	grafana-agent	compiled-in:1	1	1	1	1	/usr/bin/grafana-agent
@@ -99,7 +99,7 @@ mdfried-0.22.8-1-x86_64	mdfried	compiled-in:1	1	1	1	1	/usr/bin/mdfried
 meilisearch-1:1.60.2-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
 metasploit-6.5.15-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-3-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
-mise-2026.12.16-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
+mise-2026.12.19-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
 modrinth-app-0.24.2-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.6-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
@@ -116,7 +116,7 @@ nodejs-lts-jod-22.24.0-1-x86_64	nodejs-lts-jod	compiled-in:1	0	0	1	1	/usr/bin/no
 nodejs-lts-krypton-24.22.3-3-x86_64	nodejs-lts-krypton	compiled-in:1	0	0	1	1	/usr/bin/node
 nsight-compute-2026.4.1.3-1-x86_64	nsight-compute	vendored-pem-file:2,compiled-in:1,vendored-in-archive:1	1	1	1	4	/usr/lib/nsight-compute/extras/python/cacert.pem /usr/lib/nsight-compute/host/linux-desktop-glibc_2_11_3-x64/libQt6WebEngineCore.so.6 /usr/lib/nsight-compute/host/target-linux-x64/python/lib/python3.12/ensurepip/_bundled/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem
 nsight-systems-2026.5.2.448-1-x86_64	nsight-systems	vendored-in-archive:2,vendored-pem-file:2,compiled-in:1	1	1	1	5	/usr/lib/nsight-systems/host-linux-x64/libQt6WebEngineCore.so.6 /usr/lib/nsight-systems/host-linux-x64/python/lib/python3.12/ensurepip/_bundled/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem /usr/lib/nsight-systems/host-linux-x64/python/lib/python3.12/site-packages/pip/_vendor/certifi/cacert.pem
-numa-0.25.4-1-x86_64	numa	compiled-in:1	0	0	1	1	/usr/bin/numa
+numa-0.26.0-1-x86_64	numa	compiled-in:1	0	0	1	1	/usr/bin/numa
 numbat-1.24.0-1-x86_64	numbat	compiled-in:1	1	0	1	1	/usr/bin/numbat
 nushell-0.118.0-1-x86_64	nushell	compiled-in:1	0	0	1	1	/usr/bin/nu
 oculante-0.9.6-1-x86_64	oculante	compiled-in:1	1	0	1	1	/usr/bin/oculante
@@ -168,9 +168,9 @@ servo-0.9.0-2-x86_64	servo	compiled-in:1	0	0	1	1	/usr/lib/servo/servoshell
 shadowsocks-rust-1.25.0-1-x86_64	shadowsocks-rust	compiled-in:4	1	0	1	4	/usr/bin/sslocal /usr/bin/ssmanager /usr/bin/ssserver
 signal-desktop-8.39.3-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/signal-desktop/signal-desktop
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
-sing-box-1.14.11-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
+sing-box-1.14.11-2-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-2-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
-smolvm-1.45.7-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
+smolvm-1.45.9-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
 snapper-fmt-0.14.2-1-x86_64	snapper-fmt	compiled-in:1	0	0	1	1	/usr/bin/snapper-fmt
 solr-10.1.0-1-any	solr	vendored-in-archive:2	0	1	0	2	/usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/solr/modules/gcs-repository/lib/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
