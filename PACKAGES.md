@@ -49,7 +49,7 @@ Fix: Patch the bundle inside the archive at build time, or patch the code to use
 - [ ] **gitlab-runner** — `/usr/lib/gitlab-runner/helper-images/prebuilt-alpine-x86_64.tar.xz!unxz` (+3 more)
 - [ ] **gradle** — `/usr/share/java/gradle/lib/plugins/google-api-client-1.34.0.jar!com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **intellij-idea-oss** — `/usr/share/idea/plugins/gradle-plugin/lib/intellij.libraries.gradle.jar!org/gradle/internal/impldep/com/google/api/client/googleapis/google.jks` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
-- [ ] **jadx** — `/usr/share/java/jadx/lib/jadx-1.5.6-all.jar!libj2v8_linux_x86_64.so` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
+- [ ] **jadx** — `/usr/share/java/jadx/lib/jadx-1.5.7-all.jar!libj2v8_linux_x86_64.so` (+1 more) · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **jython** — `/opt/jython/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
 - [ ] **nsight-compute** — `/usr/lib/nsight-compute/host/target-linux-x64/python/lib/python3.12/ensurepip/_bundled/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem` · includes ECC G3
 - [ ] **nsight-systems** — `/usr/lib/nsight-systems/host-linux-x64/python/lib/python3.12/ensurepip/_bundled/pip-26.0.1-py3-none-any.whl!pip/_vendor/certifi/cacert.pem` (+1 more) · includes ECC G3
@@ -73,7 +73,7 @@ Fix: Generate the keystore from `${cacert}/etc/ssl/certs/ca-bundle.crt` at build
 - [ ] **openfire** — `/etc/openfire/security/truststore` · includes ECC G3 · includes AAA
 - [ ] **pycharm-community-edition** — `/usr/share/pycharm/jbr/lib/security/cacerts`
 
-### Compiled into a binary (174)
+### Compiled into a binary (175)
 
 Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`, NSS from cacert), or bump the embedded root crate.
 
@@ -177,7 +177,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **openai-codex** — `/usr/lib/openai-codex/bin/codex` (+2 more)
 - [ ] **opencode** — `/usr/bin/opencode`
 - [ ] **opencode-desktop** — `/usr/bin/opencode-desktop`
-- [ ] **opendeck** — `/usr/bin/opendeck` · includes ECC G3
+- [ ] **opendeck** — `/usr/bin/opendeck`
 - [ ] **openobserve** — `/usr/bin/openobserve`
 - [ ] **pixi** — `/usr/bin/pixi`
 - [ ] **pnpm** — `/usr/bin/pnpm`
@@ -196,6 +196,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **rebels-in-the-sky** — `/usr/bin/rebels-in-the-sky` · includes ECC G3
 - [ ] **retroarch** — `/usr/bin/retroarch` · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **rustdesk** — `/usr/lib/rustdesk/lib/librustdesk.so`
+- [ ] **rustscan** — `/usr/bin/rustscan`
 - [ ] **rustypaste-cli** — `/usr/bin/rpaste` · includes ECC G3
 - [ ] **sable** — `/usr/lib/sable/app.asar.unpacked/dist/sable_node.node`
 - [ ] **samply** — `/usr/bin/samply` · includes ECC G3 · includes AAA
