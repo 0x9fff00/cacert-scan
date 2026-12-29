@@ -73,7 +73,7 @@ Fix: Generate the keystore from `${cacert}/etc/ssl/certs/ca-bundle.crt` at build
 - [ ] **openfire** — `/etc/openfire/security/truststore` · includes ECC G3 · includes AAA
 - [ ] **pycharm-community-edition** — `/usr/share/pycharm/jbr/lib/security/cacerts`
 
-### Compiled into a binary (175)
+### Compiled into a binary (176)
 
 Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`, NSS from cacert), or bump the embedded root crate.
 
@@ -191,6 +191,7 @@ Fix: Rebuild with a system-store option (rustls-native-certs, `--use-system-ca`,
 - [ ] **python-vl-convert** — `/usr/lib/python3.14/site-packages/vl_convert/vl_convert.abi3.so` · includes ECC G3 · includes AAA
 - [ ] **qt6-webengine** — `/usr/lib/qt6/webenginedriver` (+1 more) · includes AAA
 - [ ] **rainfrog** — `/usr/bin/rainfrog` · includes ECC G3
+- [ ] **ratspace** — `/usr/bin/ratspace`
 - [ ] **rattler-build** — `/usr/bin/rattler-build` · includes ECC G3
 - [ ] **readest** — `/usr/share/Readest/readest` (+1 more) · includes ECC G3 · includes AAA
 - [ ] **rebels-in-the-sky** — `/usr/bin/rebels-in-the-sky` · includes ECC G3
