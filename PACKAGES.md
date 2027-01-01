@@ -26,7 +26,7 @@ Fix: Replace the file with a symlink to `${cacert}/etc/ssl/certs/ca-bundle.crt`,
 - [ ] **nmap** — `/usr/share/ncat/ca-bundle.crt` · includes ECC G3
 - [ ] **nsight-compute** — `/usr/lib/nsight-compute/extras/python/cacert.pem` (+1 more) · includes ECC G3
 - [ ] **nsight-systems** — `/usr/lib/nsight-systems/host-linux-x64/python/lib/python3.12/site-packages/pip/_vendor/certifi/cacert.pem` (+1 more) · includes ECC G3
-- [ ] **osquery** — `/usr/share/osquery/certs/certs.pem` · stale bundle, no SSL.com 2022 · includes ECC G3 · includes AAA
+- [ ] **osquery** — `/usr/share/osquery/certs/certs.pem`
 - [ ] **python-botocore** — `/usr/lib/python3.14/site-packages/botocore/cacert.pem` · stale bundle, no SSL.com 2022 · includes AAA
 - [ ] **python-grpcio** — `/usr/lib/python3.14/site-packages/grpc/_cython/_credentials/roots.pem`
 - [ ] **python-pip** — `/usr/lib/python3.14/site-packages/pip/_vendor/certifi/cacert.pem`

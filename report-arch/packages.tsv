@@ -82,13 +82,13 @@ intellij-idea-oss-2026.3.2-1-x86_64	intellij-idea-oss	compiled-in:2,vendored-in-
 jadx-1.5.7-1-any	jadx	vendored-in-archive:2	0	1	0	2	/usr/share/java/jadx/lib/jadx-1.5.7-all.jar!libj2v8_linux_x86_64.so /usr/share/java/jadx/lib/jadx-1.5.7-all.jar!libj2v8_win32_x86_64.dll
 jolt-1.2.0-3-x86_64	jolt	compiled-in:1	1	0	1	1	/usr/bin/jolt
 jumpy-0.12.2-1-x86_64	jumpy	compiled-in:1	1	1	1	1	/usr/lib/jumpy
-jython-2.7.4-3-any	jython	vendored-in-archive:1,vendored-pem-file:1	1	1	0	2	/opt/jython/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem /opt/jython/Lib/site-packages/pip/_vendor/certifi/cacert.pem
+jython-2.7.5-1-any	jython	vendored-in-archive:1,vendored-pem-file:1	1	1	0	2	/opt/jython/Lib/ensurepip/_bundled/pip-19.1-py2.py3-none-any.whl!pip/_vendor/certifi/cacert.pem /opt/jython/Lib/site-packages/pip/_vendor/certifi/cacert.pem
 kwaak-0.19.0-2-x86_64	kwaak	compiled-in:1	1	0	1	1	/usr/bin/kwaak
 lact-0.10.1-2-x86_64	lact	compiled-in:1	1	0	1	1	/usr/bin/lact
 legba-1.3.0-2-x86_64	legba	compiled-in:1	1	1	1	1	/usr/bin/legba
 libressl-4.4.1-1-x86_64	libressl	vendored-pem-file:1	0	0	1	1	/etc/libressl/cert.pem
 librewolf-162.0.1_1-3-x86_64	librewolf	compiled-in:1	0	1	1	1	/usr/lib/librewolf/libxul.so
-links-2.30-3-x86_64	links	compiled-in:1	1	1	0	1	/usr/bin/links
+links-2.30-4-x86_64	links	compiled-in:1	1	1	0	1	/usr/bin/links
 llmfit-1.1.28-1-x86_64	llmfit	compiled-in:1	0	0	1	1	/usr/bin/llmfit
 marmite-0.4.3-1-x86_64	marmite	compiled-in:1	0	0	1	1	/usr/bin/marmite
 matrix-authentication-service-1.31.1-1-x86_64	matrix-authentication-service	compiled-in:1	0	0	1	1	/usr/bin/mas-cli
@@ -99,7 +99,7 @@ mdfried-0.22.8-1-x86_64	mdfried	compiled-in:1	1	1	1	1	/usr/bin/mdfried
 meilisearch-1:1.60.2-1-x86_64	meilisearch	compiled-in:1	1	0	1	1	/usr/bin/meilisearch
 metasploit-6.5.15-1-x86_64	metasploit	vendored-pem-file:3	0	1	1	3	/opt/metasploit/vendor/bundle/ruby/3.4.0/gems/aws-sdk-core-3.263.0/ca-bundle.crt /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert.pem /opt/metasploit/vendor/bundle/ruby/3.4.0/gems/httpclient-2.10.0/lib/httpclient/cacert1024.pem
 mirro-rs-0.2.3-3-x86_64	mirro-rs	compiled-in:1	1	1	1	1	/usr/bin/mirro-rs
-mise-2026.12.22-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
+mise-2026.12.23-1-x86_64	mise	compiled-in:1	0	0	1	1	/usr/bin/mise
 modrinth-app-0.24.2-1-x86_64	modrinth-app	compiled-in:1	0	0	1	1	/usr/lib/modrinth-app
 mullvad-vpn-daemon-2026.6-1-x86_64	mullvad-vpn-daemon	compiled-in:1	1	0	1	1	/usr/bin/mullvad-daemon
 naev-0.13.5-3-x86_64	naev	compiled-in:1	0	0	1	1	/usr/bin/naev
@@ -129,7 +129,7 @@ openobserve-1.3.0-1-x86_64	openobserve	compiled-in:1	0	0	1	1	/usr/bin/openobserv
 opensearch-discovery-gce-plugin-3.10.1-1-x86_64	opensearch-discovery-gce-plugin	vendored-in-archive:2	0	1	0	2	/usr/share/opensearch/plugins/discovery-gce/google-api-client-1.35.2.jar!com/google/api/client/googleapis/google.jks /usr/share/opensearch/plugins/discovery-gce/google-api-client-1.35.2.jar!com/google/api/client/googleapis/google.p12
 opensearch-ml-commons-plugin-3.10.1.0-1-x86_64	opensearch-ml-commons-plugin	vendored-in-archive:4	1	1	1	4	/usr/share/opensearch/plugins/opensearch-ml/tokenizers-0.31.1.jar!native/lib/win-x86_64/cpu/tokenizers.dll /usr/share/opensearch/plugins/opensearch-ml/tokenizers-0.31.1.jar!native/lib/linux-x86_64/cpu/libtokenizers.so /usr/share/opensearch/plugins/opensearch-ml/tokenizers-0.31.1.jar!native/lib/osx-aarch64/cpu/libtokenizers.dylib
 opensearch-repository-gcs-plugin-3.10.1-1-x86_64	opensearch-repository-gcs-plugin	vendored-in-archive:2	0	1	0	2	/usr/share/opensearch/plugins/repository-gcs/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.p12 /usr/share/opensearch/plugins/repository-gcs/google-api-client-2.7.2.jar!com/google/api/client/googleapis/google.jks
-osquery-5.24.0-1-x86_64	osquery	vendored-pem-file:1	1	1	0	1	/usr/share/osquery/certs/certs.pem
+osquery-5.24.1-1-x86_64	osquery	vendored-pem-file:1	0	0	1	1	/usr/share/osquery/certs/certs.pem
 pixi-0.87.0-1-x86_64	pixi	compiled-in:1	0	0	1	1	/usr/bin/pixi
 pnpm-12.29.0-1-x86_64	pnpm	compiled-in:1	0	0	1	1	/usr/bin/pnpm
 prek-0.6.2-1-x86_64	prek	compiled-in:1	0	0	1	1	/usr/bin/prek
@@ -150,7 +150,7 @@ python-vl-convert-1.9.0-2-x86_64	python-vl-convert	compiled-in:1	1	1	1	1	/usr/li
 python-wassima-2.1.5-1-any	python-wassima	vendored-pem-file:3	0	0	1	3	/usr/lib/python3.14/site-packages/wassima/_os/__pycache__/_embed.cpython-314.opt-1.pyc /usr/lib/python3.14/site-packages/wassima/_os/__pycache__/_embed.cpython-314.pyc /usr/lib/python3.14/site-packages/wassima/_os/_embed.py
 qt6-webengine-6.140.1-1-x86_64	qt6-webengine	compiled-in:2	0	1	1	2	/usr/lib/libQt6WebEngineCore.so.6.140.1 /usr/lib/qt6/webenginedriver
 rainfrog-0.4.7-1-x86_64	rainfrog	compiled-in:1	1	0	1	1	/usr/bin/rainfrog
-ratspace-0.5.0-1-x86_64	ratspace	compiled-in:1	0	0	1	1	/usr/bin/ratspace
+ratspace-0.6.0-1-x86_64	ratspace	compiled-in:1	0	0	1	1	/usr/bin/ratspace
 rattler-build-0.55.1-2-x86_64	rattler-build	compiled-in:1	1	0	1	1	/usr/bin/rattler-build
 readest-0.12.26-1-x86_64	readest	compiled-in:2	1	1	1	2	/usr/share/Readest/libcef.so /usr/share/Readest/readest
 rebels-in-the-sky-1.8.1-1-x86_64	rebels-in-the-sky	compiled-in:1	1	0	1	1	/usr/bin/rebels-in-the-sky
@@ -170,7 +170,7 @@ servo-0.9.0-2-x86_64	servo	compiled-in:1	0	0	1	1	/usr/lib/servo/servoshell
 shadowsocks-rust-1.25.0-1-x86_64	shadowsocks-rust	compiled-in:4	1	0	1	4	/usr/bin/sslocal /usr/bin/ssmanager /usr/bin/ssserver
 signal-desktop-8.39.3-1-x86_64	signal-desktop	compiled-in:1	1	1	1	1	/usr/lib/signal-desktop/signal-desktop
 signstar-host-0.1.1-1-x86_64	signstar-host	compiled-in:3	0	0	1	3	/usr/bin/signstar-configure /usr/bin/signstar-download-key-certificates /usr/bin/signstar-sign
-sing-box-1.14.12-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
+sing-box-1.14.13-1-x86_64	sing-box	compiled-in:1	1	1	1	1	/usr/bin/sing-box
 smartcat-2.2.0-2-x86_64	smartcat	compiled-in:1	1	1	1	1	/usr/bin/sc
 smolvm-1.45.9-1-x86_64	smolvm	compiled-in:2,vendored-pem-file:1	0	0	1	3	/usr/lib/smolvm/agent-rootfs/etc/ssl/certs/ca-certificates.crt /usr/lib/smolvm/agent-rootfs/usr/local/bin/smolvm-agent /usr/lib/smolvm/smolvm-bin
 sn0int-0.26.1-2-x86_64	sn0int	compiled-in:1	1	1	0	1	/usr/bin/sn0int
@@ -213,7 +213,7 @@ wordpress-7.2.0-1-any	wordpress	vendored-pem-file:1	0	0	1	1	/usr/share/webapps/w
 worker-build-0.9.0-1-x86_64	worker-build	compiled-in:1	0	0	1	1	/usr/bin/worker-build
 wp-cli-3.0.1-1-any	wp-cli	vendored-pem-file:1	0	0	1	1	/usr/bin/wp
 xbuild-0.2.0-3-x86_64	xbuild	compiled-in:1	1	1	0	1	/usr/bin/x
-xlinks-2.30-3-x86_64	xlinks	compiled-in:1	1	1	0	1	/usr/bin/xlinks
+xlinks-2.30-4-x86_64	xlinks	compiled-in:1	1	1	0	1	/usr/bin/xlinks
 zaproxy-2.17.0-4-any	zaproxy	vendored-in-archive:4	1	0	1	4	/usr/share/zaproxy/plugin/selenium-release-15.43.0.zap!libs/selenium-manager-4.39.0.jar!org/openqa/selenium/manager/linux/selenium-manager /usr/share/zaproxy/plugin/selenium-release-15.43.0.zap!libs/selenium-manager-4.39.0.jar!org/openqa/selenium/manager/macos/selenium-manager /usr/share/zaproxy/plugin/selenium-release-15.43.0.zap!libs/selenium-manager-4.39.0.jar!org/openqa/selenium/manager/windows/selenium-manager.exe
 zed-1.34.0-1-x86_64	zed	compiled-in:1	0	1	1	1	/usr/lib/zed/zed-editor
 zeroclaw-0.9.1-1-x86_64	zeroclaw	compiled-in:1	0	0	1	1	/usr/bin/zeroclaw

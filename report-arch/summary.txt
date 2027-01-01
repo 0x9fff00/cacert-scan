@@ -1,6 +1,6 @@
-packages scanned: 15870  failed: 0  findings: 1819
+packages scanned: 15871  failed: 0  findings: 1820
 cacert bundle hashes used to detect injected copies (Nix only): 0
-fixture-or-other                 files=   834 distinct-packages=  230
+fixture-or-other                 files=   835 distinct-packages=  231
 has-emudhra-spki-blocklist       files=   326 distinct-packages=  228
 keystore-no-known-roots          files=   283 distinct-packages=  230
 compiled-in                      files=   209 distinct-packages=  176
